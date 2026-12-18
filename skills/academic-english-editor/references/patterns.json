@@ -1,0 +1,823 @@
+[
+  {
+    "id": "S01",
+    "profile": "general",
+    "zh": "研究目的",
+    "en": "Specify the aim",
+    "pattern": "We aimed to estimate [quantity] in [population] over [period].",
+    "why": "A precise verb makes the intended answer visible.",
+    "when": "Omit a period or comparison absent from the source.",
+    "basis": [
+      "C01",
+      "L02"
+    ],
+    "aliases": [
+      "aim",
+      "objective",
+      "研究问题"
+    ]
+  },
+  {
+    "id": "S02",
+    "profile": "methods",
+    "zh": "方法与用途",
+    "en": "Link each method to one task",
+    "pattern": "We used [method A] to estimate [quantity] and [method B] to assess [property].",
+    "why": "Each operation names its target.",
+    "when": "A shared purpose can stay shared. Preserve a many-to-many mapping when present.",
+    "basis": [
+      "C01",
+      "C19"
+    ],
+    "aliases": [
+      "操作",
+      "目的",
+      "method"
+    ]
+  },
+  {
+    "id": "S03",
+    "profile": "methods",
+    "zh": "样本来源",
+    "en": "Combine scope and collection",
+    "pattern": "We collected [records] from [sources] over [calendar period].",
+    "why": "One main clause connects the material, source and period.",
+    "when": "Do not convert a calendar span into total exposure time.",
+    "basis": [
+      "C05"
+    ],
+    "aliases": [
+      "数据收集",
+      "sample"
+    ]
+  },
+  {
+    "id": "S04",
+    "profile": "prediction",
+    "zh": "分步模型",
+    "en": "Connect an output to its next use",
+    "pattern": "The first stage returns [output]. The second uses [output] to [task].",
+    "why": "The repeated noun makes the interface explicit.",
+    "when": "Verify whether the output is a class, a score or a probability.",
+    "basis": [
+      "C06"
+    ],
+    "aliases": [
+      "输入",
+      "输出",
+      "stage"
+    ]
+  },
+  {
+    "id": "S05",
+    "profile": "prediction",
+    "zh": "预测时间窗",
+    "en": "Anchor both time windows",
+    "pattern": "We used [inputs] recorded before [index event] to predict [outcome] during [subsequent interval].",
+    "why": "The same event separates information from outcome.",
+    "when": "Preserve inclusion of the anchor day and any gap between windows.",
+    "basis": [
+      "C09",
+      "C45"
+    ],
+    "aliases": [
+      "时点",
+      "预测",
+      "window"
+    ]
+  },
+  {
+    "id": "S06",
+    "profile": "quantities",
+    "zh": "分类后汇总",
+    "en": "Assign before aggregating",
+    "pattern": "We assigned each [unit] to [category]. For each [period], we calculated the proportion of [units] in each category.",
+    "why": "The sequence explains how the denominator arose.",
+    "when": "If categories overlap, avoid implying that their shares sum to one.",
+    "basis": [
+      "C02",
+      "C54"
+    ],
+    "aliases": [
+      "占比",
+      "aggregate"
+    ]
+  },
+  {
+    "id": "S07",
+    "profile": "statistics",
+    "zh": "反事实",
+    "en": "Define a model quantity first",
+    "pattern": "The reference curve represents [assumption]. We obtained it by [documented operation].",
+    "why": "Readers know why the operation was performed.",
+    "when": "The unobserved scenario remains conditional on the stated assumptions.",
+    "basis": [
+      "C03",
+      "L24"
+    ],
+    "aliases": [
+      "预测",
+      "参照",
+      "counterfactual"
+    ]
+  },
+  {
+    "id": "S08",
+    "profile": "writing",
+    "zh": "段落顺序",
+    "en": "Keep two rules together",
+    "pattern": "For [outcome A], we used [rule A]. For [outcome B], we used [rule B]. Both analyses estimated [contrast].",
+    "why": "Parallel sentences prevent the paragraph from leaving and returning to the same topic.",
+    "when": "Use “both” only if the target is genuinely shared.",
+    "basis": [
+      "C04",
+      "L02"
+    ],
+    "aliases": [
+      "折返",
+      "权重",
+      "paragraph"
+    ]
+  },
+  {
+    "id": "S09",
+    "profile": "writing",
+    "zh": "方法时态",
+    "en": "Report a completed operation",
+    "pattern": "We collected [material] in [period] and measured [quantity].",
+    "why": "The action is tied to a defined period.",
+    "when": "A protocol describing planned work needs a different tense.",
+    "basis": [
+      "C10"
+    ],
+    "aliases": [
+      "过去时",
+      "tense"
+    ]
+  },
+  {
+    "id": "S10",
+    "profile": "reporting",
+    "zh": "图表说明",
+    "en": "Introduce a current display",
+    "pattern": "Figure [number] shows [quantity] by [group].",
+    "why": "The subject provides a locator and the verb names what can be seen.",
+    "when": "Preserve the correct panel letter and scale.",
+    "basis": [
+      "C10",
+      "C53"
+    ],
+    "aliases": [
+      "图注",
+      "figure"
+    ]
+  },
+  {
+    "id": "S11",
+    "profile": "quantities",
+    "zh": "数值比较",
+    "en": "Let values express a difference",
+    "pattern": "The [measure] was [value A] for [A] and [value B] for [B].",
+    "why": "Each value stays attached to its group.",
+    "when": "Use matching scales. Avoid an unsupported test claim.",
+    "basis": [
+      "C33"
+    ],
+    "aliases": [
+      "比较",
+      "comparison"
+    ]
+  },
+  {
+    "id": "S12",
+    "profile": "statistics",
+    "zh": "结果比较",
+    "en": "Bind an estimate to a reference",
+    "pattern": "The estimated difference in [outcome] between [A] and [B] was [A minus B] [unit] ([interval]).",
+    "why": "The comparison and uncertainty travel together.",
+    "when": "Give the direction explicitly if the subtraction order is unclear. Preserve the interval type.",
+    "basis": [
+      "C50",
+      "L17"
+    ],
+    "aliases": [
+      "比较",
+      "difference",
+      "contrast"
+    ]
+  },
+  {
+    "id": "S13",
+    "profile": "statistics",
+    "zh": "未达显著",
+    "en": "Retain an inconclusive estimate",
+    "pattern": "The estimated [contrast] was [estimate] ([interval]). The comparison did not meet [stated criterion].",
+    "why": "The estimate remains visible even when the test is inconclusive.",
+    "when": "Report the second sentence only for a supplied test and criterion. Avoid an equality claim.",
+    "basis": [
+      "C50",
+      "L15"
+    ],
+    "aliases": [
+      "无显著差异",
+      "significance"
+    ]
+  },
+  {
+    "id": "S14",
+    "profile": "writing",
+    "zh": "两个方法分别对应",
+    "en": "Pair methods explicitly",
+    "pattern": "[Method A] addressed [question A], and [method B] addressed [question B].",
+    "why": "The mapping survives even with long labels.",
+    "when": "“Respectively” works for short, balanced lists with a fixed order.",
+    "basis": [
+      "C19"
+    ],
+    "aliases": [
+      "分别",
+      "respectively"
+    ]
+  },
+  {
+    "id": "S15",
+    "profile": "statistics",
+    "zh": "阈值",
+    "en": "Attach a threshold to a statistic",
+    "pattern": "We retained [units] for which [statistic] exceeded [cutoff].",
+    "why": "The statistic is the grammatical subject of the comparison.",
+    "when": "Check strict versus inclusive limits, sign and absolute value.",
+    "basis": [
+      "C20"
+    ],
+    "aliases": [
+      "相关系数",
+      "threshold"
+    ]
+  },
+  {
+    "id": "S16",
+    "profile": "writing",
+    "zh": "同级比较",
+    "en": "Compare the same property",
+    "pattern": "The [metric] was higher for [A] than for [B].",
+    "why": "The parallel phrases compare corresponding measures.",
+    "when": "Avoid turning a higher error metric into a claim of better performance.",
+    "basis": [
+      "C19",
+      "C31"
+    ],
+    "aliases": [
+      "比较",
+      "compared",
+      "than"
+    ]
+  },
+  {
+    "id": "S17",
+    "profile": "writing",
+    "zh": "明确指代",
+    "en": "Repeat the label",
+    "pattern": "Among [items], [label] received the highest [score].",
+    "why": "The named item replaces a distant pronoun.",
+    "when": "Check the rank and any ties before adding a superlative.",
+    "basis": [
+      "C18"
+    ],
+    "aliases": [
+      "代词",
+      "former"
+    ]
+  },
+  {
+    "id": "S18",
+    "profile": "writing",
+    "zh": "名词链",
+    "en": "Name the relationship",
+    "pattern": "We summarized [measure] by [group] using records from [source].",
+    "why": "Two prepositions distinguish grouping from origin.",
+    "when": "Do not invent a grouping variable to simplify a heading.",
+    "basis": [
+      "C16"
+    ],
+    "aliases": [
+      "来源",
+      "by",
+      "from"
+    ]
+  },
+  {
+    "id": "S19",
+    "profile": "methods",
+    "zh": "例子与实体",
+    "en": "Match examples to their class",
+    "pattern": "The sample included [category] such as [examples].",
+    "why": "The class establishes the level at which examples belong.",
+    "when": "A complete list should be identified as complete when that distinction matters.",
+    "basis": [
+      "C14"
+    ],
+    "aliases": [
+      "类别",
+      "such as"
+    ]
+  },
+  {
+    "id": "S20",
+    "profile": "methods",
+    "zh": "成对比较",
+    "en": "Reduce duplicate actions",
+    "pattern": "Panelists compared each pair of [items] on [scale].",
+    "why": "The action appears once and retains the scale.",
+    "when": "Only use a completed verb when participants actually performed the task.",
+    "basis": [
+      "C08"
+    ],
+    "aliases": [
+      "专家",
+      "比较",
+      "pairwise"
+    ]
+  },
+  {
+    "id": "S21",
+    "profile": "methods",
+    "zh": "共识对象",
+    "en": "State what the panel agreed on",
+    "pattern": "The panel reached consensus on [property] of [items].",
+    "why": "The result names both the property and the items.",
+    "when": "Keep the consensus criterion if central. Do not imply independent validation.",
+    "basis": [
+      "C32"
+    ],
+    "aliases": [
+      "一致性",
+      "agreement"
+    ]
+  },
+  {
+    "id": "S22",
+    "profile": "evidence",
+    "zh": "应用前景",
+    "en": "Name a potential use",
+    "pattern": "The [output] may help [user] decide [specific decision].",
+    "why": "The sentence names a concrete prospective use.",
+    "when": "Do not invent a beneficiary or weaken evidence of measured benefit.",
+    "basis": [
+      "C07",
+      "C40"
+    ],
+    "aliases": [
+      "用途",
+      "implication"
+    ]
+  },
+  {
+    "id": "S23",
+    "profile": "evidence",
+    "zh": "解释机制",
+    "en": "Connect an explanation to an observation",
+    "pattern": "[Observation]. One possible explanation is [hypothesis].",
+    "why": "The claim and its interpretation occupy separate sentences.",
+    "when": "An alternative mechanism must be supported or explicitly framed as proposed by the author.",
+    "basis": [
+      "C40",
+      "L09"
+    ],
+    "aliases": [
+      "机制",
+      "explanation"
+    ]
+  },
+  {
+    "id": "S24",
+    "profile": "evidence",
+    "zh": "局限",
+    "en": "Connect the constraint to its consequence",
+    "pattern": "Because [design constraint], we could not distinguish [A] from [B].",
+    "why": "The reader learns which inference is limited.",
+    "when": "If the implication is new, offer it separately in a language-only edit.",
+    "basis": [
+      "C35"
+    ],
+    "aliases": [
+      "局限性",
+      "limitation"
+    ]
+  },
+  {
+    "id": "S25",
+    "profile": "general",
+    "zh": "研究空白",
+    "en": "Narrow the unresolved question",
+    "pattern": "Previous work established [known result] in [scope]. Whether [specific extension] remains unclear.",
+    "why": "The second sentence defines the precise remaining problem.",
+    "when": "Only use “established” when justified. A short reading list cannot support a claim of priority.",
+    "basis": [
+      "L02",
+      "C59"
+    ],
+    "aliases": [
+      "前言",
+      "gap"
+    ]
+  },
+  {
+    "id": "S26",
+    "profile": "general",
+    "zh": "产物与用途",
+    "en": "Separate a tool from its use",
+    "pattern": "We developed [tool] to assess [target]. We evaluated [measured property] in [sample].",
+    "why": "The two verbs mark different stages.",
+    "when": "Omit the second sentence if only development was completed.",
+    "basis": [
+      "C07",
+      "C32"
+    ],
+    "aliases": [
+      "研究阶段",
+      "development"
+    ]
+  },
+  {
+    "id": "S27",
+    "profile": "writing",
+    "zh": "一句两个任务",
+    "en": "Split observation and interpretation",
+    "pattern": "[Measured outcome] changed by [amount]. This pattern may reflect [proposed explanation].",
+    "why": "A measured change can stay definite while uncertainty attaches to the explanation.",
+    "when": "Retain the original degree of certainty and evidence for the interpretation.",
+    "basis": [
+      "C40",
+      "L09"
+    ],
+    "aliases": [
+      "结果",
+      "讨论",
+      "interpretation"
+    ]
+  },
+  {
+    "id": "S28",
+    "profile": "writing",
+    "zh": "省略主语",
+    "en": "Restore a recoverable subject",
+    "pattern": "After [step], [actor] assessed [object] using [method].",
+    "why": "The named actor prevents a dangling modifier.",
+    "when": "If the actor is unknown, use a passive clause that leaves it unspecified.",
+    "basis": [
+      "C06",
+      "C11"
+    ],
+    "aliases": [
+      "主动语态",
+      "actor"
+    ]
+  },
+  {
+    "id": "S29",
+    "profile": "writing",
+    "zh": "强调对象",
+    "en": "Continue the current topic",
+    "pattern": "[Material] was collected in [period]. It was then assessed by [reviewers].",
+    "why": "The second sentence continues to discuss the same object.",
+    "when": "Repeat the noun if another possible antecedent intervenes.",
+    "basis": [
+      "C11",
+      "C18"
+    ],
+    "aliases": [
+      "被动语态",
+      "topic"
+    ]
+  },
+  {
+    "id": "S30",
+    "profile": "writing",
+    "zh": "把握否定范围",
+    "en": "Preserve a partial negative",
+    "pattern": "Not all [units] completed [step].",
+    "why": "The quantifier keeps the statement from excluding every unit by default.",
+    "when": "Check whether the source means “none”, “not all” or “not necessarily”.",
+    "basis": [
+      "C36",
+      "L10"
+    ],
+    "aliases": [
+      "否定",
+      "negation"
+    ]
+  },
+  {
+    "id": "S31",
+    "profile": "quantities",
+    "zh": "数量与占比",
+    "en": "Report opposite directions",
+    "pattern": "The count rose from [a] to [b], while the share fell from [x%] to [y%].",
+    "why": "Changing totals can reconcile both observations.",
+    "when": "Check periods and denominators. Do not compute a missing share from unmatched sources.",
+    "basis": [
+      "C46"
+    ],
+    "aliases": [
+      "比例",
+      "share"
+    ]
+  },
+  {
+    "id": "S32",
+    "profile": "quantities",
+    "zh": "百分点",
+    "en": "Name an absolute difference",
+    "pattern": "The proportion rose from [a%] to [b%], an increase of [difference] percentage points.",
+    "why": "The unit identifies subtraction on the percentage scale.",
+    "when": "Use supplied precision or authorized arithmetic. Do not infer an exact difference from rounded endpoints.",
+    "basis": [
+      "C46"
+    ],
+    "aliases": [
+      "percent",
+      "变化"
+    ]
+  },
+  {
+    "id": "S33",
+    "profile": "quantities",
+    "zh": "终值与增量",
+    "en": "Express a ratio without ambiguity",
+    "pattern": "The final [value] was [ratio] times the [reference value].",
+    "why": "The multiplier names a final level relative to its baseline.",
+    "when": "Confirm the denominator and avoid a relative increase for a zero baseline.",
+    "basis": [
+      "C34"
+    ],
+    "aliases": [
+      "倍数",
+      "倍",
+      "ratio"
+    ]
+  },
+  {
+    "id": "S34",
+    "profile": "quantities",
+    "zh": "重复记录",
+    "en": "Name both counting units",
+    "pattern": "[People] submitted [responses] across [sessions].",
+    "why": "The number of records and number of contributors remain distinct.",
+    "when": "If only records are counted, omit the participant total.",
+    "basis": [
+      "C47"
+    ],
+    "aliases": [
+      "人数",
+      "人次",
+      "unit"
+    ]
+  },
+  {
+    "id": "S35",
+    "profile": "quantities",
+    "zh": "日期定义",
+    "en": "Tie dates to events",
+    "pattern": "We assigned each [record] to the month in which it was [event].",
+    "why": "The event determines which clock is used.",
+    "when": "Use “received”, “sent” or “entered” only as defined by the data.",
+    "basis": [
+      "C48"
+    ],
+    "aliases": [
+      "时间",
+      "日期",
+      "date"
+    ]
+  },
+  {
+    "id": "S36",
+    "profile": "statistics",
+    "zh": "时间序列",
+    "en": "Separate raw and fitted comparisons",
+    "pattern": "The period means differed by [amount]. The estimated level change at [boundary] was [estimate].",
+    "why": "The first contrast describes observed periods and the second describes a fitted quantity.",
+    "when": "Do not swap a slope change into the level-change slot. Confirm the time origin.",
+    "basis": [
+      "C51",
+      "L24"
+    ],
+    "aliases": [
+      "水平变化",
+      "比较",
+      "ITS"
+    ]
+  },
+  {
+    "id": "S37",
+    "profile": "statistics",
+    "zh": "调整前后",
+    "en": "Keep adjusted and raw estimates distinct",
+    "pattern": "The unadjusted [measure] was [value]. After adjustment for [covariates], the estimate was [value].",
+    "why": "The repeated label preserves the target and separates the models.",
+    "when": "If samples also changed, make that clear before attributing the difference to adjustment.",
+    "basis": [
+      "L16",
+      "C49"
+    ],
+    "aliases": [
+      "校正",
+      "adjusted"
+    ]
+  },
+  {
+    "id": "S38",
+    "profile": "statistics",
+    "zh": "多重比较",
+    "en": "Keep test labels with values",
+    "pattern": "For [contrast], the unadjusted P value was [p] and the [method]-adjusted P value was [q].",
+    "why": "This avoids a misleading swap in a compact table note.",
+    "when": "Confirm what each symbol means here. Adjusted coefficients are a separate matter.",
+    "basis": [
+      "C49",
+      "L14"
+    ],
+    "aliases": [
+      "P",
+      "Q",
+      "校正"
+    ]
+  },
+  {
+    "id": "S39",
+    "profile": "prediction",
+    "zh": "开发与评价",
+    "en": "Track the data split",
+    "pattern": "We developed [model] using [data A] and evaluated [property] using [data B].",
+    "why": "A reader can identify which sample did which job.",
+    "when": "State any reuse of data. A second label alone cannot establish independence.",
+    "basis": [
+      "C45",
+      "L18"
+    ],
+    "aliases": [
+      "训练",
+      "验证",
+      "validation"
+    ]
+  },
+  {
+    "id": "S40",
+    "profile": "prediction",
+    "zh": "性能比较",
+    "en": "Limit a performance claim",
+    "pattern": "On [evaluation set], [metric] was [value] for [model A] and [value] for [model B].",
+    "why": "Both models have the same named metric and sample.",
+    "when": "Use this pattern only when both models share those conditions.",
+    "basis": [
+      "C31",
+      "L19"
+    ],
+    "aliases": [
+      "比较",
+      "性能",
+      "performance"
+    ]
+  },
+  {
+    "id": "S41",
+    "profile": "evidence",
+    "zh": "因果目的",
+    "en": "Distinguish a target from a descriptive result",
+    "pattern": "We aimed to estimate the effect of [action] on [outcome]. In the raw comparison, [observed difference].",
+    "why": "A causal target and an unadjusted observation can coexist.",
+    "when": "Do not supply a causal aim for a descriptive study or discard an explicitly supported causal estimate.",
+    "basis": [
+      "C58",
+      "L13"
+    ],
+    "aliases": [
+      "因果",
+      "比较",
+      "causal"
+    ]
+  },
+  {
+    "id": "S42",
+    "profile": "evidence",
+    "zh": "归属",
+    "en": "Keep a claim with its source",
+    "pattern": "[Authors] proposed [mechanism] [citation]. In our sample, we observed [pattern].",
+    "why": "The reader can tell which study supplied each proposition.",
+    "when": "Do not move the citation to a sentence about a different finding.",
+    "basis": [
+      "C59",
+      "L10"
+    ],
+    "aliases": [
+      "引文",
+      "引用",
+      "attribution"
+    ]
+  },
+  {
+    "id": "S43",
+    "profile": "evidence",
+    "zh": "访谈结果",
+    "en": "Mark reported experience",
+    "pattern": "[Participants] described [experience] in [context].",
+    "why": "The actor and reporting verb preserve the form of evidence.",
+    "when": "A quoted account must remain distinct from a measured rate or prevalence.",
+    "basis": [
+      "C57",
+      "L23"
+    ],
+    "aliases": [
+      "质性",
+      "interview"
+    ]
+  },
+  {
+    "id": "S44",
+    "profile": "reporting",
+    "zh": "多面板图注",
+    "en": "Match panels to their encodings",
+    "pattern": "(A) [Outcome, unit and sample]. (B) [Comparison and reference]. [Symbols] indicate [quantity].",
+    "why": "Readers can interpret each panel without guessing what visual elements mean.",
+    "when": "Do not define an interval, marker or color from appearance alone.",
+    "basis": [
+      "C53",
+      "L17"
+    ],
+    "aliases": [
+      "图表",
+      "图例",
+      "caption"
+    ]
+  },
+  {
+    "id": "S45",
+    "profile": "reporting",
+    "zh": "筛选流程",
+    "en": "Name records, reports and studies",
+    "pattern": "We screened [records] and assessed [reports] for eligibility. The included reports described [studies].",
+    "why": "The nouns change as the review moves through its stages.",
+    "when": "Preserve missing reports, duplicates and distinct reasons for exclusion when provided.",
+    "basis": [
+      "L20"
+    ],
+    "aliases": [
+      "系统综述",
+      "review"
+    ]
+  },
+  {
+    "id": "S46",
+    "profile": "reporting",
+    "zh": "给作者的问题",
+    "en": "Ask one answerable question",
+    "pattern": "[Location A] gives [value A] for [quantity], while [location B] gives [value B]. Which applies to [analysis]?",
+    "why": "A bounded query avoids asking the author to recheck everything.",
+    "when": "First verify that the two passages describe the same population, time and statistic.",
+    "basis": [
+      "C56",
+      "C49"
+    ],
+    "aliases": [
+      "确认",
+      "冲突",
+      "query"
+    ]
+  },
+  {
+    "id": "S47",
+    "profile": "reporting",
+    "zh": "回复审稿人",
+    "en": "Connect a reply to a verified change",
+    "pattern": "[Direct answer]. We revised [location] to clarify [specific point].",
+    "why": "The response makes the action verifiable.",
+    "when": "Use the past tense only for changes actually made. Supply line numbers only when verified.",
+    "basis": [
+      "L21",
+      "L22"
+    ],
+    "aliases": [
+      "审稿意见",
+      "reviewer"
+    ]
+  },
+  {
+    "id": "S48",
+    "profile": "reporting",
+    "zh": "未采纳建议",
+    "en": "Explain a supported decision",
+    "pattern": "We retained [choice] because [reason]. [Existing or confirmed clarification and location].",
+    "why": "A specific rationale is more useful than a blanket defense.",
+    "when": "Avoid inventing new analyses, edits or reasons to make a reply sound cooperative.",
+    "basis": [
+      "L21",
+      "L22"
+    ],
+    "aliases": [
+      "审稿人",
+      "回复",
+      "reviewer"
+    ]
+  }
+]

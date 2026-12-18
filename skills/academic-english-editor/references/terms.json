@@ -1,0 +1,3421 @@
+[
+  {
+    "id": "T001",
+    "profile": "general",
+    "zh": "研究目的",
+    "en": "aim to estimate, compare or develop",
+    "when": "Name the operation that directly answers the research question.",
+    "avoid": "“Explore the value of” can hide the deliverable.",
+    "example": "We aimed to compare reading speeds across formats.",
+    "basis": [
+      "C01",
+      "C07"
+    ],
+    "aliases": [
+      "目的",
+      "目标",
+      "aim",
+      "objective",
+      "目的句",
+      "研究目标",
+      "研究意图",
+      "aims"
+    ]
+  },
+  {
+    "id": "T002",
+    "profile": "general",
+    "zh": "探讨",
+    "en": "explore",
+    "when": "Use for an open question without a prespecified directional answer.",
+    "avoid": "A formal hypothesis test can be misrepresented as open exploration.",
+    "example": "We explored how tutors described feedback.",
+    "basis": [
+      "C01",
+      "L13"
+    ],
+    "aliases": [
+      "探索",
+      "exploratory"
+    ]
+  },
+  {
+    "id": "T003",
+    "profile": "general",
+    "zh": "建立",
+    "en": "develop",
+    "when": "Use when the work produces a reusable tool, procedure or framework.",
+    "avoid": "“Establish” can imply a result has been settled.",
+    "example": "We developed a rubric for short essays.",
+    "basis": [
+      "C07"
+    ],
+    "aliases": [
+      "构建",
+      "制定",
+      "development",
+      "建立框架",
+      "开发",
+      "construct"
+    ]
+  },
+  {
+    "id": "T004",
+    "profile": "general",
+    "zh": "推导",
+    "en": "derive",
+    "when": "Use when the statement follows through mathematical or logical steps.",
+    "avoid": "“Develop” alone can hide the stated basis of an equation.",
+    "example": "We derived the index from the balance equation.",
+    "basis": [
+      "C01",
+      "C03"
+    ],
+    "aliases": [
+      "建立",
+      "derivation"
+    ]
+  },
+  {
+    "id": "T005",
+    "profile": "general",
+    "zh": "评估",
+    "en": "assess or evaluate",
+    "when": "Specify the property, material and setting being assessed.",
+    "avoid": "“Evaluate the system” can suggest an end-to-end test when only one property was studied.",
+    "example": "We evaluated the legibility of the labels.",
+    "basis": [
+      "C31",
+      "C38"
+    ],
+    "aliases": [
+      "评价",
+      "assessment",
+      "evaluation",
+      "评价效果",
+      "评估效果"
+    ]
+  },
+  {
+    "id": "T006",
+    "profile": "general",
+    "zh": "估计",
+    "en": "estimate",
+    "when": "Use for an unknown quantity inferred from data or a fitted model.",
+    "avoid": "“Calculate” can obscure the target and its uncertainty.",
+    "example": "We estimated the difference in mean waiting time.",
+    "basis": [
+      "C51",
+      "L15"
+    ],
+    "aliases": [
+      "估算",
+      "estimate"
+    ]
+  },
+  {
+    "id": "T007",
+    "profile": "general",
+    "zh": "计算",
+    "en": "calculate",
+    "when": "Use for an explicitly defined operation on recorded values.",
+    "avoid": "“Estimate” can make deterministic arithmetic sound model-based.",
+    "example": "We calculated the proportion of requests answered.",
+    "basis": [
+      "C02",
+      "C54"
+    ],
+    "aliases": [
+      "核算",
+      "compute"
+    ]
+  },
+  {
+    "id": "T008",
+    "profile": "general",
+    "zh": "测量",
+    "en": "measure",
+    "when": "Name the observed quantity and the unit or procedure when material.",
+    "avoid": "“Assess” may lose the physical or operational definition.",
+    "example": "We measured leaf area in square centimeters.",
+    "basis": [
+      "C01",
+      "C13"
+    ],
+    "aliases": [
+      "测定",
+      "measurement"
+    ]
+  },
+  {
+    "id": "T009",
+    "profile": "general",
+    "zh": "比较",
+    "en": "compare A with B on a stated measure",
+    "when": "Use the same outcome, scale and population definition on both sides.",
+    "avoid": "A score compared directly with a whole system has mismatched objects.",
+    "example": "We compared the mean scores for the two formats.",
+    "basis": [
+      "C19",
+      "C31"
+    ],
+    "aliases": [
+      "对比",
+      "comparison",
+      "compare",
+      "组间比较"
+    ]
+  },
+  {
+    "id": "T010",
+    "profile": "general",
+    "zh": "发现",
+    "en": "find or observe",
+    "when": "Use for a measured result. “Observe” can emphasize direct observation.",
+    "avoid": "A dramatic verb can imply novelty that the source never claimed.",
+    "example": "We observed a seasonal pattern in visits.",
+    "basis": [
+      "C29",
+      "C59"
+    ],
+    "aliases": [
+      "观察到",
+      "found",
+      "observed"
+    ]
+  },
+  {
+    "id": "T011",
+    "profile": "general",
+    "zh": "识别",
+    "en": "identify",
+    "when": "Name the entity or feature found by the stated procedure.",
+    "avoid": "“Discover” may overstate novelty or mechanism.",
+    "example": "We identified three recurring themes.",
+    "basis": [
+      "C17",
+      "C57"
+    ],
+    "aliases": [
+      "确定",
+      "identification"
+    ]
+  },
+  {
+    "id": "T012",
+    "profile": "general",
+    "zh": "研究问题",
+    "en": "research question or task",
+    "when": "Name the specific question in argument, or the task in a technical evaluation.",
+    "avoid": "“This issue” may lack a recoverable antecedent.",
+    "example": "Both teams addressed the same labeling task.",
+    "basis": [
+      "C17"
+    ],
+    "aliases": [
+      "问题",
+      "任务",
+      "task"
+    ]
+  },
+  {
+    "id": "T013",
+    "profile": "general",
+    "zh": "效果",
+    "en": "effect on a named outcome",
+    "when": "Use for a defined intervention contrast with an appropriate inferential basis.",
+    "avoid": "Raw group differences alone do not justify an effect claim.",
+    "example": "We aimed to estimate the effect of tutoring on attendance.",
+    "basis": [
+      "C58",
+      "L13"
+    ],
+    "aliases": [
+      "效应",
+      "影响",
+      "effect",
+      "影响因素",
+      "干预效应"
+    ]
+  },
+  {
+    "id": "T014",
+    "profile": "general",
+    "zh": "效果",
+    "en": "effectiveness",
+    "when": "Use for the specified outcome under the implementation conditions the authors evaluated.",
+    "avoid": "Introducing an outcome benefit during a process evaluation changes the study.",
+    "example": "We assessed the program’s effectiveness in routine classes.",
+    "basis": [
+      "C07",
+      "C31"
+    ],
+    "aliases": [
+      "实际效果",
+      "实效",
+      "干预效果"
+    ]
+  },
+  {
+    "id": "T015",
+    "profile": "general",
+    "zh": "效果",
+    "en": "efficacy",
+    "when": "Use when the author evaluates an intervention under the defined conditions of an efficacy study.",
+    "avoid": "Classifier metrics alone provide no evidence for this label.",
+    "example": "The trial assessed the efficacy of the training program.",
+    "basis": [
+      "C07",
+      "C31"
+    ],
+    "aliases": [
+      "功效",
+      "干预效果",
+      "疗效"
+    ]
+  },
+  {
+    "id": "T016",
+    "profile": "general",
+    "zh": "可行性",
+    "en": "feasibility",
+    "when": "Use for whether a procedure can be carried out under stated constraints.",
+    "avoid": "Feasibility alone leaves outcome benefit open.",
+    "example": "The pilot examined the feasibility of evening sessions.",
+    "basis": [
+      "C07",
+      "C45"
+    ],
+    "aliases": [
+      "可实施性",
+      "feasible"
+    ]
+  },
+  {
+    "id": "T017",
+    "profile": "general",
+    "zh": "潜在用途",
+    "en": "may inform or could support",
+    "when": "Identify the decision and intended user when use remains prospective.",
+    "avoid": "“Improved decisions” would imply that a benefit was measured.",
+    "example": "The estimates may inform staff scheduling.",
+    "basis": [
+      "C07",
+      "C40"
+    ],
+    "aliases": [
+      "应用价值",
+      "潜在价值",
+      "用途",
+      "potential use"
+    ]
+  },
+  {
+    "id": "T018",
+    "profile": "general",
+    "zh": "适用性",
+    "en": "applicability",
+    "when": "Relate a finding to a particular setting, decision or intended population.",
+    "avoid": "Stability across resamples alone cannot establish suitability elsewhere.",
+    "example": "Applicability to smaller schools remains uncertain.",
+    "basis": [
+      "C35",
+      "C45"
+    ],
+    "aliases": [
+      "适用",
+      "applicable"
+    ]
+  },
+  {
+    "id": "T019",
+    "profile": "general",
+    "zh": "可推广性",
+    "en": "generalizability",
+    "when": "Name the population, period or setting beyond the original sample.",
+    "avoid": "A large sample alone cannot justify “universal”.",
+    "example": "The results may not generalize beyond the spring term.",
+    "basis": [
+      "C35",
+      "L11"
+    ],
+    "aliases": [
+      "外推",
+      "推广性",
+      "generalisability"
+    ]
+  },
+  {
+    "id": "T020",
+    "profile": "general",
+    "zh": "稳健性",
+    "en": "robustness to a specified change",
+    "when": "Use when the relevant perturbation or sensitivity analysis was actually examined.",
+    "avoid": "Grammatical repair alone gives no basis for “robust”.",
+    "example": "The ordering was robust to the alternative weighting rule.",
+    "basis": [
+      "C44",
+      "C45"
+    ],
+    "aliases": [
+      "robust",
+      "稳健",
+      "敏感性分析",
+      "robustness"
+    ]
+  },
+  {
+    "id": "T021",
+    "profile": "methods",
+    "zh": "研究设计",
+    "en": "study design",
+    "when": "Use the design supported by how the sample was assembled and followed.",
+    "avoid": "Retrospective data collection alone does not define a case–control design.",
+    "example": "We conducted a cross-sectional survey of commuters.",
+    "basis": [
+      "L16"
+    ],
+    "aliases": [
+      "设计",
+      "design"
+    ]
+  },
+  {
+    "id": "T022",
+    "profile": "methods",
+    "zh": "纳入",
+    "en": "include",
+    "when": "Identify what entered a sample or analysis after eligibility decisions.",
+    "avoid": "“Recruit” would add active enrollment to a record review.",
+    "example": "We included entries with a valid date.",
+    "basis": [
+      "C56",
+      "L16"
+    ],
+    "aliases": [
+      "入选",
+      "inclusion",
+      "纳入标准",
+      "included"
+    ]
+  },
+  {
+    "id": "T023",
+    "profile": "methods",
+    "zh": "招募",
+    "en": "recruit",
+    "when": "Use for active recruitment of people or sites.",
+    "avoid": "Screening a database for records does not imply contact.",
+    "example": "We recruited volunteers through local libraries.",
+    "basis": [
+      "C41",
+      "L16"
+    ],
+    "aliases": [
+      "募集",
+      "recruitment"
+    ]
+  },
+  {
+    "id": "T024",
+    "profile": "methods",
+    "zh": "符合条件",
+    "en": "eligible",
+    "when": "Use for units meeting the stated criteria before any later exclusions.",
+    "avoid": "A screened record may fail the criteria. Eligibility alone does not ensure analysis.",
+    "example": "Of the applications screened, 80 were eligible.",
+    "basis": [
+      "C56"
+    ],
+    "aliases": [
+      "合格",
+      "eligibility"
+    ]
+  },
+  {
+    "id": "T025",
+    "profile": "methods",
+    "zh": "分析单位",
+    "en": "unit of analysis",
+    "when": "Specify which entity contributes to a comparison or estimate.",
+    "avoid": "One row, one person and one independent observation need not coincide.",
+    "example": "The unit of analysis was the essay.",
+    "basis": [
+      "C13",
+      "C47"
+    ],
+    "aliases": [
+      "观测单位",
+      "analysis unit",
+      "分析对象",
+      "单位"
+    ]
+  },
+  {
+    "id": "T026",
+    "profile": "methods",
+    "zh": "分组",
+    "en": "group by or assign to",
+    "when": "Use “group by” for an observed attribute and “assign to” for an actual allocation or coding step.",
+    "avoid": "“Randomize” requires a random allocation process.",
+    "example": "We grouped responses by submission month.",
+    "basis": [
+      "C02",
+      "C48"
+    ],
+    "aliases": [
+      "归类",
+      "分配",
+      "grouping",
+      "assignment"
+    ]
+  },
+  {
+    "id": "T027",
+    "profile": "methods",
+    "zh": "评价框架",
+    "en": "assessment framework",
+    "when": "Use for an organized set of concepts or criteria intended to guide evaluation.",
+    "avoid": "An operational scoring tool may require additional rules and testing.",
+    "example": "The panel developed an assessment framework for workshops.",
+    "basis": [
+      "C07"
+    ],
+    "aliases": [
+      "评价体系",
+      "指标体系",
+      "framework",
+      "评价指标体系",
+      "评估框架"
+    ]
+  },
+  {
+    "id": "T028",
+    "profile": "methods",
+    "zh": "指标",
+    "en": "indicator or measure",
+    "when": "Choose “indicator” for a sign of a broader construct and “measure” for the recorded quantity.",
+    "avoid": "A criterion, an indicator and the score assigned to it may occupy different levels.",
+    "example": "Attendance served as an indicator of engagement.",
+    "basis": [
+      "C42",
+      "L26"
+    ],
+    "aliases": [
+      "评价指标",
+      "衡量指标",
+      "metric"
+    ]
+  },
+  {
+    "id": "T029",
+    "profile": "methods",
+    "zh": "层级",
+    "en": "domain, criterion or item",
+    "when": "Preserve the nesting and labels specified in the codebook.",
+    "avoid": "Substituting a higher-level name changes the meaning of rows.",
+    "example": "Each domain contains several items.",
+    "basis": [
+      "C42"
+    ],
+    "aliases": [
+      "指标层",
+      "准则",
+      "维度",
+      "hierarchy"
+    ]
+  },
+  {
+    "id": "T030",
+    "profile": "methods",
+    "zh": "成对比较",
+    "en": "pairwise comparisons",
+    "when": "Use when comparisons are defined for pairs of objects.",
+    "avoid": "“Paired observations” implies a data relationship, which is a different concept.",
+    "example": "Panelists made pairwise comparisons of the designs.",
+    "basis": [
+      "C08",
+      "C19"
+    ],
+    "aliases": [
+      "两两比较",
+      "pairwise"
+    ]
+  },
+  {
+    "id": "T031",
+    "profile": "methods",
+    "zh": "共识",
+    "en": "reach consensus on",
+    "when": "State the issue and the criterion for declaring consensus when supplied.",
+    "avoid": "An average score need not establish consensus.",
+    "example": "The panel reached consensus on the wording of five items.",
+    "basis": [
+      "C32"
+    ],
+    "aliases": [
+      "达成共识",
+      "consensus",
+      "达成一致"
+    ]
+  },
+  {
+    "id": "T032",
+    "profile": "methods",
+    "zh": "一致性",
+    "en": "agreement",
+    "when": "Use for matching ratings, assignments or decisions across assessors or methods.",
+    "avoid": "Correlation can be high even with systematic differences.",
+    "example": "We assessed agreement between the two raters.",
+    "basis": [
+      "C32",
+      "C43"
+    ],
+    "aliases": [
+      "一致程度",
+      "一致",
+      "评分者",
+      "一致性评价",
+      "一致性分析",
+      "一致性检验",
+      "interrater agreement"
+    ]
+  },
+  {
+    "id": "T033",
+    "profile": "methods",
+    "zh": "一致性",
+    "en": "internal consistency",
+    "when": "Use for relationships among items within a scale when that property was assessed.",
+    "avoid": "Agreement between raters concerns a different source of variation.",
+    "example": "We examined the internal consistency of the scale.",
+    "basis": [
+      "C32",
+      "C42"
+    ],
+    "aliases": [
+      "内部一致性",
+      "consistency",
+      "一致性评价",
+      "内部一致"
+    ]
+  },
+  {
+    "id": "T034",
+    "profile": "methods",
+    "zh": "一致性",
+    "en": "concordance",
+    "when": "Use for a defined concordance measure or a specified ordering relationship.",
+    "avoid": "Identify the coefficient before choosing a technical label.",
+    "example": "We calculated the coefficient of concordance for the rankings.",
+    "basis": [
+      "C32",
+      "C30"
+    ],
+    "aliases": [
+      "协调程度",
+      "concordance"
+    ]
+  },
+  {
+    "id": "T035",
+    "profile": "methods",
+    "zh": "可靠性",
+    "en": "reliability",
+    "when": "Name the aspect assessed, such as repeat measurements over time.",
+    "avoid": "Agreement after discussion does not establish independent reliability.",
+    "example": "We assessed test–retest reliability over two weeks.",
+    "basis": [
+      "C43"
+    ],
+    "aliases": [
+      "信度",
+      "reliability"
+    ]
+  },
+  {
+    "id": "T036",
+    "profile": "methods",
+    "zh": "效度",
+    "en": "validity evidence",
+    "when": "Identify the interpretation or use for which evidence was obtained.",
+    "avoid": "A single agreement statistic cannot validate every use of a scale.",
+    "example": "The study examined evidence for the proposed interpretation of the scores.",
+    "basis": [
+      "C07",
+      "C32"
+    ],
+    "aliases": [
+      "有效性",
+      "验证",
+      "validity",
+      "有效性验证"
+    ]
+  },
+  {
+    "id": "T037",
+    "profile": "methods",
+    "zh": "验证",
+    "en": "verify a calculation",
+    "when": "Use for checking implementation or arithmetic against a specified reference.",
+    "avoid": "This does not imply evaluation on an independent population.",
+    "example": "We verified the totals against the source ledger.",
+    "basis": [
+      "C30",
+      "C45"
+    ],
+    "aliases": [
+      "核实",
+      "核验",
+      "verification",
+      "verify"
+    ]
+  },
+  {
+    "id": "T038",
+    "profile": "methods",
+    "zh": "预先设定",
+    "en": "prespecified",
+    "when": "Use only if the decision preceded the relevant analysis or access point.",
+    "avoid": "A plausible threshold need not have been chosen in advance.",
+    "example": "We applied the prespecified threshold.",
+    "basis": [
+      "C20",
+      "C41"
+    ],
+    "aliases": [
+      "预设",
+      "规定",
+      "prespecified"
+    ]
+  },
+  {
+    "id": "T039",
+    "profile": "methods",
+    "zh": "观察时间",
+    "en": "observation period",
+    "when": "Name the calendar span over which records could be collected.",
+    "avoid": "Duration per unit may vary within the study period.",
+    "example": "The observation period ran from March through July.",
+    "basis": [
+      "C05",
+      "C39"
+    ],
+    "aliases": [
+      "研究期间",
+      "观察期",
+      "study period"
+    ]
+  },
+  {
+    "id": "T040",
+    "profile": "methods",
+    "zh": "持续集成",
+    "en": "continuous integration (CI)",
+    "when": "Use in software development when the manuscript defines an automated integration process.",
+    "avoid": "Expanding CI as a statistical interval here changes the topic.",
+    "example": "A continuous integration (CI) workflow ran the tests.",
+    "basis": [
+      "C30"
+    ],
+    "aliases": [
+      "CI",
+      "continuous integration"
+    ]
+  },
+  {
+    "id": "T041",
+    "profile": "prediction",
+    "zh": "效果",
+    "en": "model performance",
+    "when": "Use for the set of evaluated properties on named data.",
+    "avoid": "A broad label can hide which metrics actually improved.",
+    "example": "We evaluated model performance on held-out essays.",
+    "basis": [
+      "C31",
+      "L18"
+    ],
+    "aliases": [
+      "表现",
+      "预测效果",
+      "分类效果",
+      "performance",
+      "性能",
+      "性能表现",
+      "模型性能",
+      "分类性能",
+      "模型效果",
+      "评估效果",
+      "预测表现"
+    ]
+  },
+  {
+    "id": "T042",
+    "profile": "prediction",
+    "zh": "准确率",
+    "en": "classification accuracy",
+    "when": "Use when the metric is the fraction of correctly classified instances.",
+    "avoid": "An area under a curve is a different measure.",
+    "example": "Accuracy was the proportion of excerpts labeled correctly.",
+    "basis": [
+      "C13",
+      "C31"
+    ],
+    "aliases": [
+      "正确率",
+      "accuracy",
+      "正确分类率",
+      "准确性"
+    ]
+  },
+  {
+    "id": "T043",
+    "profile": "prediction",
+    "zh": "区分度",
+    "en": "discrimination",
+    "when": "Use for distinguishing different outcome classes under the stated metric.",
+    "avoid": "A ranking measure alone cannot establish calibration.",
+    "example": "We evaluated discrimination using the area under the ROC curve.",
+    "basis": [
+      "C31",
+      "L19"
+    ],
+    "aliases": [
+      "鉴别能力",
+      "区分能力",
+      "AUC",
+      "discriminative",
+      "区分性",
+      "受试者工作特征曲线下面积",
+      "ROC AUC"
+    ]
+  },
+  {
+    "id": "T044",
+    "profile": "prediction",
+    "zh": "校准",
+    "en": "calibration",
+    "when": "Use for agreement between predicted and observed outcomes over the prediction range.",
+    "avoid": "A single accuracy score cannot establish probability calibration.",
+    "example": "The plot compares predicted probabilities with observed proportions.",
+    "basis": [
+      "L19"
+    ],
+    "aliases": [
+      "校正",
+      "一致性",
+      "校准度",
+      "预测校准"
+    ]
+  },
+  {
+    "id": "T045",
+    "profile": "prediction",
+    "zh": "模型开发",
+    "en": "develop a prediction model",
+    "when": "Use for the work of building the model and specifying its output.",
+    "avoid": "Training alone does not establish the utility of deployment.",
+    "example": "We developed a model to predict course completion.",
+    "basis": [
+      "C07",
+      "L18"
+    ],
+    "aliases": [
+      "构建模型",
+      "development"
+    ]
+  },
+  {
+    "id": "T046",
+    "profile": "prediction",
+    "zh": "训练集",
+    "en": "training set",
+    "when": "Use for the observations used to fit model parameters.",
+    "avoid": "A development dataset may also include data used for tuning.",
+    "example": "We fitted the model on the training set.",
+    "basis": [
+      "C45",
+      "L18"
+    ],
+    "aliases": [
+      "训练数据",
+      "training"
+    ]
+  },
+  {
+    "id": "T047",
+    "profile": "prediction",
+    "zh": "调参",
+    "en": "tune hyperparameters",
+    "when": "Identify the data used to choose settings.",
+    "avoid": "Do not call the selection score an independent final evaluation.",
+    "example": "We used a separate set to select the penalty.",
+    "basis": [
+      "C45",
+      "L18"
+    ],
+    "aliases": [
+      "超参数选择",
+      "validation set",
+      "tuning"
+    ]
+  },
+  {
+    "id": "T048",
+    "profile": "prediction",
+    "zh": "测试集",
+    "en": "test set",
+    "when": "Name the role of the reserved data and preserve how they were used.",
+    "avoid": "Calling a set “test” cannot establish that selection never used it.",
+    "example": "We evaluated the selected model on the test set.",
+    "basis": [
+      "C45",
+      "L18"
+    ],
+    "aliases": [
+      "测试数据",
+      "留出集",
+      "held-out",
+      "test"
+    ]
+  },
+  {
+    "id": "T049",
+    "profile": "prediction",
+    "zh": "验证",
+    "en": "evaluate predictive performance",
+    "when": "Choose this for a performance assessment with named metrics and data.",
+    "avoid": "“Validated” on its own can overstate what is known.",
+    "example": "We evaluated the model on essays from the next term.",
+    "basis": [
+      "L18",
+      "L19"
+    ],
+    "aliases": [
+      "模型验证",
+      "评价模型",
+      "evaluation",
+      "validation",
+      "模型评估",
+      "验证效果",
+      "性能评价"
+    ]
+  },
+  {
+    "id": "T050",
+    "profile": "prediction",
+    "zh": "内部验证",
+    "en": "internal validation",
+    "when": "Use for the specified within-development assessment, including resampling where applicable.",
+    "avoid": "An additional fold comes from the same source dataset.",
+    "example": "We used bootstrapping for internal validation.",
+    "basis": [
+      "L18",
+      "L19"
+    ],
+    "aliases": [
+      "验证",
+      "交叉验证",
+      "cross-validation"
+    ]
+  },
+  {
+    "id": "T051",
+    "profile": "prediction",
+    "zh": "外部验证",
+    "en": "external validation",
+    "when": "Use when the independent data source and evaluation procedure support the description.",
+    "avoid": "A convenient random split alone cannot support an external claim.",
+    "example": "We evaluated the fixed model in an independent cohort.",
+    "basis": [
+      "L18",
+      "L19"
+    ],
+    "aliases": [
+      "独立验证",
+      "验证",
+      "外部评价"
+    ]
+  },
+  {
+    "id": "T052",
+    "profile": "prediction",
+    "zh": "时间验证",
+    "en": "temporal evaluation",
+    "when": "Name which period supplied development data and which supplied evaluation data.",
+    "avoid": "A later period alone says nothing about a new geographic site.",
+    "example": "We fitted the model on earlier terms and evaluated it on a later term.",
+    "basis": [
+      "C45",
+      "L18"
+    ],
+    "aliases": [
+      "跨时期验证",
+      "验证",
+      "temporal validation"
+    ]
+  },
+  {
+    "id": "T053",
+    "profile": "prediction",
+    "zh": "稳定性",
+    "en": "stability under resampling",
+    "when": "Describe how much the results change under resampling or another named perturbation.",
+    "avoid": "A stable partition can lack external usefulness.",
+    "example": "We assessed cluster stability under repeated subsampling.",
+    "basis": [
+      "C44",
+      "C45"
+    ],
+    "aliases": [
+      "聚类稳定性",
+      "stability"
+    ]
+  },
+  {
+    "id": "T054",
+    "profile": "prediction",
+    "zh": "信息泄漏",
+    "en": "information leakage",
+    "when": "State how information unavailable at prediction time could enter training or evaluation.",
+    "avoid": "A time split alone cannot certify absence of leakage.",
+    "example": "We checked whether any input was recorded after prediction time.",
+    "basis": [
+      "C45"
+    ],
+    "aliases": [
+      "时间泄漏",
+      "数据泄露",
+      "temporal leakage",
+      "data leakage",
+      "数据泄漏"
+    ]
+  },
+  {
+    "id": "T055",
+    "profile": "prediction",
+    "zh": "分类",
+    "en": "classify a named unit",
+    "when": "Use for assigning an item to a category. Indicate the target when timing matters.",
+    "avoid": "A contemporaneous label need not describe a future event.",
+    "example": "The classifier assigned a genre to each passage.",
+    "basis": [
+      "C13",
+      "C17"
+    ],
+    "aliases": [
+      "分类任务",
+      "classification",
+      "分类器"
+    ]
+  },
+  {
+    "id": "T056",
+    "profile": "prediction",
+    "zh": "预测",
+    "en": "predict an outcome",
+    "when": "Specify the target, index event and horizon when prediction concerns the future.",
+    "avoid": "A prediction model can also estimate a current state. Avoid inventing a forecast period.",
+    "example": "The model predicted returns in the month after checkout.",
+    "basis": [
+      "C09",
+      "L18"
+    ],
+    "aliases": [
+      "未来结局",
+      "prediction",
+      "forecast"
+    ]
+  },
+  {
+    "id": "T057",
+    "profile": "prediction",
+    "zh": "输入输出",
+    "en": "takes X as input and returns Y",
+    "when": "Describe the actual interface connecting two stages.",
+    "avoid": "A score, a probability and a class label have distinct meanings.",
+    "example": "The parser reads each sentence and returns a syntax tree.",
+    "basis": [
+      "C06"
+    ],
+    "aliases": [
+      "输入",
+      "输出",
+      "input",
+      "output"
+    ]
+  },
+  {
+    "id": "T058",
+    "profile": "prediction",
+    "zh": "参照模型",
+    "en": "reference model",
+    "when": "Use for the explicitly chosen comparator on the same outcome.",
+    "avoid": "The first model described need not be the baseline for comparison.",
+    "example": "Both models were compared with the reference model.",
+    "basis": [
+      "C19",
+      "C31"
+    ],
+    "aliases": [
+      "基线模型",
+      "baseline model",
+      "comparator"
+    ]
+  },
+  {
+    "id": "T059",
+    "profile": "prediction",
+    "zh": "增量表现",
+    "en": "improvement over the reference model",
+    "when": "State the changed metric, comparison sample and reference.",
+    "avoid": "A higher score on a different dataset cannot isolate improvement.",
+    "example": "Adding the weather variables reduced the mean error on the same test set.",
+    "basis": [
+      "C31",
+      "L19"
+    ],
+    "aliases": [
+      "增量价值",
+      "improvement",
+      "incremental value"
+    ]
+  },
+  {
+    "id": "T060",
+    "profile": "prediction",
+    "zh": "预后",
+    "en": "prognosis for a specified outcome",
+    "when": "Use when the study asks about the subsequent course of a condition.",
+    "avoid": "A narrow endpoint cannot support a conclusion about every later outcome.",
+    "example": "We assessed the probability of returning to work within a year.",
+    "basis": [
+      "C13",
+      "L18"
+    ],
+    "aliases": [
+      "预后价值",
+      "prognostic",
+      "prognosis"
+    ]
+  },
+  {
+    "id": "T061",
+    "profile": "statistics",
+    "zh": "显著",
+    "en": "statistically significant",
+    "when": "Use only when supported by the relevant inferential analysis and decision rule.",
+    "avoid": "A large numerical difference alone conveys no test result.",
+    "example": "The difference met the prespecified significance criterion.",
+    "basis": [
+      "C33",
+      "L14"
+    ],
+    "aliases": [
+      "显著性",
+      "统计学显著",
+      "significance",
+      "significant",
+      "统计学意义",
+      "有统计学意义",
+      "差异有统计学意义",
+      "显著差异",
+      "显著性差异",
+      "statistical significance",
+      "significantly"
+    ]
+  },
+  {
+    "id": "T062",
+    "profile": "statistics",
+    "zh": "明显",
+    "en": "higher, lower or a stated magnitude",
+    "when": "Use a quantitative description when only descriptive evidence is supplied.",
+    "avoid": "“Substantial” and “meaningful” also require support.",
+    "example": "The score was higher in the evening group.",
+    "basis": [
+      "C33",
+      "L14"
+    ],
+    "aliases": [
+      "显著",
+      "数值差异",
+      "明显差异",
+      "marked",
+      "显著差异",
+      "显著性差异",
+      "significant"
+    ]
+  },
+  {
+    "id": "T063",
+    "profile": "statistics",
+    "zh": "无显著差异",
+    "en": "no statistically significant difference was detected",
+    "when": "Use when the relevant test was reported and preserve the estimate when available.",
+    "avoid": "A large P value alone cannot establish equivalence or absence of change.",
+    "example": "The comparison did not meet the prespecified criterion for statistical significance.",
+    "basis": [
+      "C50",
+      "L15"
+    ],
+    "aliases": [
+      "不显著",
+      "无统计学意义",
+      "nonsignificant",
+      "non-significant",
+      "无统计学差异",
+      "无统计学显著差异",
+      "不具有统计学意义",
+      "差异无统计学意义",
+      "无显著性差异",
+      "not significant",
+      "non significant",
+      "not statistically significant"
+    ]
+  },
+  {
+    "id": "T064",
+    "profile": "statistics",
+    "zh": "等效",
+    "en": "equivalent within the stated bounds",
+    "when": "Use only for an appropriate equivalence assessment with its margin and outcome.",
+    "avoid": "A conventional difference test addresses another question.",
+    "example": "The estimated difference met the stated equivalence criterion.",
+    "basis": [
+      "C50",
+      "L25"
+    ],
+    "aliases": [
+      "等效性",
+      "equivalence",
+      "等效检验",
+      "equivalent"
+    ]
+  },
+  {
+    "id": "T065",
+    "profile": "statistics",
+    "zh": "置信区间",
+    "en": "confidence interval (CI)",
+    "when": "Use for uncertainty around the defined parameter under the reported method.",
+    "avoid": "Verify the interval type against the method. Preserve both its target and its confidence level.",
+    "example": "The mean difference was 2 points (95% CI 1 to 3).",
+    "basis": [
+      "C50",
+      "L15"
+    ],
+    "aliases": [
+      "CI",
+      "区间估计",
+      "confidence interval",
+      "可信区间",
+      "95% CI",
+      "95%置信区间",
+      "confidence intervals"
+    ]
+  },
+  {
+    "id": "T066",
+    "profile": "statistics",
+    "zh": "预测区间",
+    "en": "prediction interval",
+    "when": "Identify the future or new observation the interval is meant to cover.",
+    "avoid": "An interval for the mean alone gives different information.",
+    "example": "We report a prediction interval for a new observation.",
+    "basis": [
+      "C50",
+      "L15"
+    ],
+    "aliases": [
+      "PI",
+      "predictive interval"
+    ]
+  },
+  {
+    "id": "T067",
+    "profile": "statistics",
+    "zh": "标准差",
+    "en": "standard deviation (SD)",
+    "when": "Use for dispersion of the stated observations or quantity.",
+    "avoid": "Variance has squared units. The standard error serves a different purpose.",
+    "example": "Reading time averaged 32 seconds (SD 6).",
+    "basis": [
+      "C05",
+      "C31"
+    ],
+    "aliases": [
+      "离散程度",
+      "均值和标准差",
+      "SD",
+      "mean ± SD",
+      "均值±标准差",
+      "均数和标准差"
+    ]
+  },
+  {
+    "id": "T068",
+    "profile": "statistics",
+    "zh": "标准误",
+    "en": "standard error (SE)",
+    "when": "Use for estimated sampling variability of a statistic.",
+    "avoid": "Replacing SE with SD changes the meaning of an error bar.",
+    "example": "Error bars show the standard error of the mean.",
+    "basis": [
+      "C31",
+      "L15"
+    ],
+    "aliases": [
+      "均值标准误",
+      "SE",
+      "SEM",
+      "标准误差",
+      "standard error of the mean"
+    ]
+  },
+  {
+    "id": "T069",
+    "profile": "statistics",
+    "zh": "中位数",
+    "en": "median",
+    "when": "Use for the middle quantile and preserve the specified summary of spread.",
+    "avoid": "A range, quartile endpoints and the width of the interquartile range need separate labels.",
+    "example": "The median was 14 days (first and third quartiles, 9 and 18 days).",
+    "basis": [
+      "C31",
+      "C50"
+    ],
+    "aliases": [
+      "四分位数",
+      "IQR",
+      "四分位距",
+      "interquartile range"
+    ]
+  },
+  {
+    "id": "T070",
+    "profile": "statistics",
+    "zh": "P值",
+    "en": "P value",
+    "when": "Identify the test and comparison. Keep any inequality and adjustment status.",
+    "avoid": "Avoid interpreting P as the probability that the hypothesis is true.",
+    "example": "The comparison yielded P = 0.031.",
+    "basis": [
+      "C49",
+      "L14",
+      "L15"
+    ],
+    "aliases": [
+      "P",
+      "p-value",
+      "统计检验",
+      "p values",
+      "P 值"
+    ]
+  },
+  {
+    "id": "T071",
+    "profile": "statistics",
+    "zh": "校正后P值",
+    "en": "adjusted P value",
+    "when": "Use the adjustment method and symbol actually defined by the authors.",
+    "avoid": "A symbol such as Q can refer to another statistic. Multiplicity and covariate adjustment are different.",
+    "example": "The table reports raw and adjusted P values separately.",
+    "basis": [
+      "C49"
+    ],
+    "aliases": [
+      "Q",
+      "q value",
+      "q-value",
+      "P与Q",
+      "多重比较",
+      "校正",
+      "adjusted P",
+      "Q值",
+      "调整后P值",
+      "多重检验",
+      "多重比较校正",
+      "adjusted p-value",
+      "Q 值"
+    ]
+  },
+  {
+    "id": "T072",
+    "profile": "statistics",
+    "zh": "相关",
+    "en": "correlation",
+    "when": "Choose for a stated correlation analysis with the correct coefficient.",
+    "avoid": "A general association or a causal estimate may require other wording.",
+    "example": "We calculated the rank correlation between the two scores.",
+    "basis": [
+      "C20",
+      "C58"
+    ],
+    "aliases": [
+      "相关性",
+      "correlated",
+      "相关分析",
+      "correlation coefficient"
+    ]
+  },
+  {
+    "id": "T073",
+    "profile": "statistics",
+    "zh": "相关系数",
+    "en": "correlation coefficient",
+    "when": "Place the operator on the coefficient and keep its sign or absolute value as defined.",
+    "avoid": "A rounded value cannot settle the exact inclusion boundary.",
+    "example": "We retained features for which r exceeded 0.35.",
+    "basis": [
+      "C20"
+    ],
+    "aliases": [
+      "阈值",
+      "r",
+      "相关性阈值",
+      "绝对值",
+      "|r|"
+    ]
+  },
+  {
+    "id": "T074",
+    "profile": "statistics",
+    "zh": "调整",
+    "en": "adjusted for",
+    "when": "Use for the covariates included in an estimate or model.",
+    "avoid": "Adjustment does not guarantee removal of all bias.",
+    "example": "We adjusted the estimate for grade level.",
+    "basis": [
+      "L16",
+      "C45"
+    ],
+    "aliases": [
+      "校正",
+      "控制变量",
+      "协变量",
+      "adjustment",
+      "adjusted",
+      "混杂调整",
+      "混杂因素",
+      "控制混杂",
+      "confounding"
+    ]
+  },
+  {
+    "id": "T075",
+    "profile": "statistics",
+    "zh": "标准化",
+    "en": "standardization",
+    "when": "State the target distribution or the scale transformation actually used.",
+    "avoid": "Matching, weighting and scaling can represent distinct operations.",
+    "example": "We standardized both estimates to the same age distribution.",
+    "basis": [
+      "C04",
+      "C54"
+    ],
+    "aliases": [
+      "校正",
+      "标准化率",
+      "standardisation"
+    ]
+  },
+  {
+    "id": "T076",
+    "profile": "statistics",
+    "zh": "多因素回归",
+    "en": "multivariable regression",
+    "when": "Use for one modeled outcome with multiple explanatory variables.",
+    "avoid": "“Multivariate” may suggest multiple outcomes modeled jointly.",
+    "example": "We fitted a regression with attendance as the outcome and three predictors.",
+    "basis": [
+      "C19",
+      "L18"
+    ],
+    "aliases": [
+      "多变量回归",
+      "多元回归",
+      "multivariable",
+      "multiple regression"
+    ]
+  },
+  {
+    "id": "T077",
+    "profile": "statistics",
+    "zh": "多元结局分析",
+    "en": "multivariate analysis",
+    "when": "Use when several response variables are modeled jointly under the stated method.",
+    "avoid": "The number of covariates alone cannot determine this label.",
+    "example": "We modeled reading and writing scores jointly.",
+    "basis": [
+      "C19",
+      "C30"
+    ],
+    "aliases": [
+      "多变量回归",
+      "多元回归",
+      "multivariate"
+    ]
+  },
+  {
+    "id": "T078",
+    "profile": "statistics",
+    "zh": "加权",
+    "en": "weighted by",
+    "when": "State the observations, weight and outcome it applies to.",
+    "avoid": "The same weight need not apply to the next analysis.",
+    "example": "We weighted each school mean by enrollment.",
+    "basis": [
+      "C04"
+    ],
+    "aliases": [
+      "权重",
+      "weights",
+      "weighted"
+    ]
+  },
+  {
+    "id": "T079",
+    "profile": "statistics",
+    "zh": "即时水平变化",
+    "en": "estimated level change at the interruption",
+    "when": "Use for the defined discontinuity in a segmented model with a known time origin.",
+    "avoid": "The raw difference between period means is a distinct comparison.",
+    "example": "The estimated jump at the boundary was 1 point.",
+    "basis": [
+      "C51",
+      "L24"
+    ],
+    "aliases": [
+      "水平改变",
+      "即时效应",
+      "level change",
+      "ITS",
+      "即时变化",
+      "中断时间序列",
+      "interrupted time series"
+    ]
+  },
+  {
+    "id": "T080",
+    "profile": "statistics",
+    "zh": "斜率变化",
+    "en": "change in slope",
+    "when": "Use for the difference in slopes relative to the reference trend. Preserve time units.",
+    "avoid": "The post-change slope alone is a different quantity.",
+    "example": "The slope increased by 0.4 points per month.",
+    "basis": [
+      "C51",
+      "L24"
+    ],
+    "aliases": [
+      "趋势变化",
+      "slope change",
+      "ITS",
+      "斜率改变",
+      "中断时间序列",
+      "interrupted time series"
+    ]
+  },
+  {
+    "id": "T081",
+    "profile": "quantities",
+    "zh": "人数",
+    "en": "number of unique participants",
+    "when": "Use when people have been identified and counted once for the defined analysis.",
+    "avoid": "Repeated submissions may overstate this count.",
+    "example": "The survey included 61 distinct respondents.",
+    "basis": [
+      "C47",
+      "L17"
+    ],
+    "aliases": [
+      "独立个体",
+      "参与者",
+      "participants",
+      "respondents",
+      "人次与人数",
+      "受试者",
+      "人数与人次"
+    ]
+  },
+  {
+    "id": "T082",
+    "profile": "quantities",
+    "zh": "人次",
+    "en": "visits, attendances or participations",
+    "when": "Name the repeatable event behind the count.",
+    "avoid": "One person may contribute several events.",
+    "example": "The program recorded 240 visits.",
+    "basis": [
+      "C47"
+    ],
+    "aliases": [
+      "次数",
+      "就诊人次",
+      "visits",
+      "人次与人数",
+      "人数与人次"
+    ]
+  },
+  {
+    "id": "T083",
+    "profile": "quantities",
+    "zh": "答卷数",
+    "en": "number of responses",
+    "when": "Use when each submitted questionnaire counts once. Clarify if the count is item-level.",
+    "avoid": "“Respondents” requires a count of people.",
+    "example": "We received 84 completed questionnaires.",
+    "basis": [
+      "C47"
+    ],
+    "aliases": [
+      "答复",
+      "记录数",
+      "responses"
+    ]
+  },
+  {
+    "id": "T084",
+    "profile": "quantities",
+    "zh": "分母",
+    "en": "denominator",
+    "when": "Define the population eligible for this quantity and any restriction on it.",
+    "avoid": "An overall denominator can be wrong for a subgroup or later visit.",
+    "example": "The denominator was all eligible applications in that round.",
+    "basis": [
+      "C54",
+      "L17"
+    ],
+    "aliases": [
+      "基数",
+      "denominator"
+    ]
+  },
+  {
+    "id": "T085",
+    "profile": "quantities",
+    "zh": "占比",
+    "en": "proportion or share",
+    "when": "Use for a part of a specified whole in a period or category.",
+    "avoid": "The word “rate” can suggest a time denominator.",
+    "example": "The share of online submissions rose to 30%.",
+    "basis": [
+      "C02",
+      "C46"
+    ],
+    "aliases": [
+      "比例",
+      "构成比",
+      "proportion",
+      "share",
+      "百分数",
+      "百分比",
+      "比率",
+      "比例变化",
+      "率",
+      "rate"
+    ]
+  },
+  {
+    "id": "T086",
+    "profile": "quantities",
+    "zh": "发生率",
+    "en": "incidence rate",
+    "when": "Use when new events and an appropriate time-at-risk denominator are defined.",
+    "avoid": "A count of reports does not supply an incidence rate.",
+    "example": "We expressed incidence per 1,000 person-years at risk.",
+    "basis": [
+      "C55",
+      "C54"
+    ],
+    "aliases": [
+      "发生密度",
+      "率",
+      "incidence",
+      "报告发生率",
+      "比率",
+      "rate"
+    ]
+  },
+  {
+    "id": "T087",
+    "profile": "quantities",
+    "zh": "使用比例",
+    "en": "proportion with any use",
+    "when": "Use for a binary indicator within a defined set.",
+    "avoid": "The number used per person can change independently.",
+    "example": "We reported the share of members who borrowed a book.",
+    "basis": [
+      "C02",
+      "C46"
+    ],
+    "aliases": [
+      "使用率",
+      "采用比例",
+      "use",
+      "uptake"
+    ]
+  },
+  {
+    "id": "T088",
+    "profile": "quantities",
+    "zh": "平均数量",
+    "en": "mean number per unit",
+    "when": "Specify the unit and whether zero counts are included.",
+    "avoid": "A mean among users can differ from a mean across all eligible members.",
+    "example": "The mean was two loans per member, including members who borrowed no books.",
+    "basis": [
+      "C47",
+      "C54"
+    ],
+    "aliases": [
+      "例均",
+      "人均",
+      "mean count",
+      "平均用量"
+    ]
+  },
+  {
+    "id": "T089",
+    "profile": "quantities",
+    "zh": "使用者中",
+    "en": "among users",
+    "when": "Use when a calculation explicitly excludes nonusers.",
+    "avoid": "A restricted estimate cannot represent the entire group without further assumptions.",
+    "example": "Borrowers took out a mean of three books each.",
+    "basis": [
+      "C54"
+    ],
+    "aliases": [
+      "条件均值",
+      "使用者",
+      "users only"
+    ]
+  },
+  {
+    "id": "T090",
+    "profile": "quantities",
+    "zh": "百分点",
+    "en": "percentage points",
+    "when": "Use for subtraction of two percentages on the same basis.",
+    "avoid": "A relative percentage change has a different denominator.",
+    "example": "The share rose from 20% to 25%, a gain of 5 percentage points.",
+    "basis": [
+      "C46"
+    ],
+    "aliases": [
+      "绝对变化",
+      "百分比之差",
+      "pp",
+      "percentage point",
+      "percentage point change",
+      "绝对差",
+      "percent vs percentage points"
+    ]
+  },
+  {
+    "id": "T091",
+    "profile": "quantities",
+    "zh": "相对变化",
+    "en": "relative change",
+    "when": "State the reference, direction and percentage for a defined nonzero baseline.",
+    "avoid": "A percentage-point difference uses subtraction alone.",
+    "example": "The share rose by 25% relative to its original value of 20%.",
+    "basis": [
+      "C34",
+      "C46"
+    ],
+    "aliases": [
+      "百分比",
+      "相对增长",
+      "percent change",
+      "相对百分比",
+      "percent",
+      "百分比变化"
+    ]
+  },
+  {
+    "id": "T092",
+    "profile": "quantities",
+    "zh": "达到几倍",
+    "en": "was X times the reference",
+    "when": "Give the final-to-reference ratio and name the positive reference.",
+    "avoid": "“Increased by X times” may obscure whether X is the ratio or the increase.",
+    "example": "The final volume was 1.4 times its initial value.",
+    "basis": [
+      "C34"
+    ],
+    "aliases": [
+      "倍数",
+      "倍",
+      "fold",
+      "times",
+      "增加至",
+      "增加到",
+      "增幅",
+      "fold change"
+    ]
+  },
+  {
+    "id": "T093",
+    "profile": "quantities",
+    "zh": "增至",
+    "en": "increased to",
+    "when": "Use before the final value.",
+    "avoid": "“By” would name the increment.",
+    "example": "The score increased to 17 points.",
+    "basis": [
+      "C34"
+    ],
+    "aliases": [
+      "达到",
+      "升至",
+      "to",
+      "增加到"
+    ]
+  },
+  {
+    "id": "T094",
+    "profile": "quantities",
+    "zh": "增加了",
+    "en": "increased by",
+    "when": "Use for the increment, with its unit.",
+    "avoid": "“To” would name the resulting level.",
+    "example": "The score increased by 3 points, from 14 to 17.",
+    "basis": [
+      "C34"
+    ],
+    "aliases": [
+      "增加",
+      "增长",
+      "增量",
+      "by",
+      "增加幅度"
+    ]
+  },
+  {
+    "id": "T095",
+    "profile": "quantities",
+    "zh": "观察值",
+    "en": "observed value",
+    "when": "Use for a recorded measurement or explicitly described observation.",
+    "avoid": "A fitted value can be different even for a past time point.",
+    "example": "We compared observed counts with fitted counts.",
+    "basis": [
+      "C03",
+      "C51"
+    ],
+    "aliases": [
+      "实际值",
+      "observed"
+    ]
+  },
+  {
+    "id": "T096",
+    "profile": "quantities",
+    "zh": "反事实",
+    "en": "counterfactual prediction",
+    "when": "Use for an estimate under a defined alternative scenario and model.",
+    "avoid": "The alternative trajectory was never observed in the same unit at that time.",
+    "example": "The model projected attendance under the earlier schedule.",
+    "basis": [
+      "C03",
+      "L24"
+    ],
+    "aliases": [
+      "反事实预测",
+      "counterfactual"
+    ]
+  },
+  {
+    "id": "T097",
+    "profile": "quantities",
+    "zh": "时间起点",
+    "en": "index date or time origin",
+    "when": "Use one defined event to anchor all relative intervals.",
+    "avoid": "“Afterward” can attach to the wrong procedure.",
+    "example": "We defined the submission date as day zero.",
+    "basis": [
+      "C09",
+      "C48"
+    ],
+    "aliases": [
+      "目标日期",
+      "锚点",
+      "index date",
+      "时间锚点",
+      "预测起点"
+    ]
+  },
+  {
+    "id": "T098",
+    "profile": "quantities",
+    "zh": "时间窗",
+    "en": "during the interval before or after",
+    "when": "Specify direction, start, end and any inclusion of the anchor day when given.",
+    "avoid": "“Within a week of” may be ambiguous about which side of the date counts.",
+    "example": "We counted visits in the seven days before enrollment.",
+    "basis": [
+      "C09",
+      "C45"
+    ],
+    "aliases": [
+      "窗口",
+      "时间范围",
+      "window",
+      "lookback"
+    ]
+  },
+  {
+    "id": "T099",
+    "profile": "quantities",
+    "zh": "截至",
+    "en": "as of or through",
+    "when": "Use “as of” for status at a cutoff and “through” for coverage including the stated end.",
+    "avoid": "A retrieval date may differ from the latest event date.",
+    "example": "The archive included returns received through June.",
+    "basis": [
+      "C48",
+      "C55"
+    ],
+    "aliases": [
+      "截止",
+      "截至日期",
+      "cutoff"
+    ]
+  },
+  {
+    "id": "T100",
+    "profile": "quantities",
+    "zh": "分别为",
+    "en": "give the value beside each label",
+    "when": "Use explicit pairs when the order is hard to track.",
+    "avoid": "Two lists with different lengths cannot be paired with “respectively”.",
+    "example": "The median was 9 days for print and 7 days for audio.",
+    "basis": [
+      "C19"
+    ],
+    "aliases": [
+      "分别",
+      "respectively"
+    ]
+  },
+  {
+    "id": "T101",
+    "profile": "evidence",
+    "zh": "相关",
+    "en": "was associated with",
+    "when": "Use for the observed relation when the analysis supports an association.",
+    "avoid": "A causal verb changes the interpretation. A correlation coefficient is a more specific result.",
+    "example": "Longer trips were associated with lower attendance.",
+    "basis": [
+      "C58",
+      "L13"
+    ],
+    "aliases": [
+      "关联",
+      "相关性",
+      "association",
+      "associated",
+      "关联性",
+      "影响因素",
+      "相关因素",
+      "影响",
+      "association with"
+    ]
+  },
+  {
+    "id": "T102",
+    "profile": "evidence",
+    "zh": "因果效应",
+    "en": "causal effect",
+    "when": "Use for an explicitly causal target or a justified interpretation under the stated assumptions.",
+    "avoid": "Asking a causal question does not guarantee a causal answer.",
+    "example": "We aimed to estimate the causal effect of the new schedule.",
+    "basis": [
+      "C58",
+      "L13"
+    ],
+    "aliases": [
+      "因果",
+      "影响",
+      "causal"
+    ]
+  },
+  {
+    "id": "T103",
+    "profile": "evidence",
+    "zh": "提示",
+    "en": "suggest",
+    "when": "Use when an observation lends support to a tentative interpretation.",
+    "avoid": "“Demonstrate” can convert an interpretation into an established result.",
+    "example": "The timing suggests a possible seasonal influence.",
+    "basis": [
+      "C40",
+      "L09"
+    ],
+    "aliases": [
+      "表明",
+      "说明",
+      "推测",
+      "可能提示",
+      "证据",
+      "indicate"
+    ]
+  },
+  {
+    "id": "T104",
+    "profile": "evidence",
+    "zh": "显示",
+    "en": "show",
+    "when": "Use to report a directly supported quantity or what a display contains.",
+    "avoid": "Avoid assigning a mechanism to a table that reports only a pattern.",
+    "example": "Table 2 shows longer waits in winter.",
+    "basis": [
+      "C28",
+      "C40"
+    ],
+    "aliases": [
+      "表明",
+      "说明",
+      "show"
+    ]
+  },
+  {
+    "id": "T105",
+    "profile": "evidence",
+    "zh": "支持",
+    "en": "support",
+    "when": "Identify the specific proposition that the evidence bears on.",
+    "avoid": "Evidence for one prediction may leave alternatives open.",
+    "example": "The findings support the predicted direction of change.",
+    "basis": [
+      "C32",
+      "L10"
+    ],
+    "aliases": [
+      "佐证",
+      "证据",
+      "证据支持"
+    ]
+  },
+  {
+    "id": "T106",
+    "profile": "evidence",
+    "zh": "证明",
+    "en": "demonstrate or prove",
+    "when": "Reserve “prove” for an actual proof or a context that warrants it. Name what the demonstration established.",
+    "avoid": "An estimate with uncertainty cannot be upgraded by a reporting verb.",
+    "example": "The appendix proves the identity for all positive integers.",
+    "basis": [
+      "C44",
+      "L09"
+    ],
+    "aliases": [
+      "证实",
+      "证明了",
+      "proof"
+    ]
+  },
+  {
+    "id": "T107",
+    "profile": "evidence",
+    "zh": "可能",
+    "en": "may, might or could",
+    "when": "Preserve the nature of the uncertainty, such as possibility, ability or a conditional outcome.",
+    "avoid": "A modal on the observation can weaken a known result when only its cause is uncertain.",
+    "example": "The peaks may reflect holiday travel.",
+    "basis": [
+      "C28",
+      "C40"
+    ],
+    "aliases": [
+      "也许",
+      "或许",
+      "may",
+      "hedging",
+      "可能性",
+      "不确定性",
+      "hedge",
+      "uncertainty"
+    ]
+  },
+  {
+    "id": "T108",
+    "profile": "evidence",
+    "zh": "未能发现",
+    "en": "did not detect",
+    "when": "Use for the outcome of a search, test or inspection within its coverage.",
+    "avoid": "“There was none” can exceed what the method could detect.",
+    "example": "We did not detect a change within the sampling period.",
+    "basis": [
+      "C36",
+      "C50"
+    ],
+    "aliases": [
+      "未见",
+      "未发现",
+      "no evidence"
+    ]
+  },
+  {
+    "id": "T109",
+    "profile": "evidence",
+    "zh": "并非所有",
+    "en": "not all",
+    "when": "Keep the negative attached to the universal quantifier.",
+    "avoid": "“None” excludes every case.",
+    "example": "Not all schools submitted a report.",
+    "basis": [
+      "C36",
+      "L10"
+    ],
+    "aliases": [
+      "不全是",
+      "并非全部",
+      "否定"
+    ]
+  },
+  {
+    "id": "T110",
+    "profile": "evidence",
+    "zh": "仅在",
+    "en": "only in",
+    "when": "Place the restriction on the observed setting, sample or analysis.",
+    "avoid": "A restriction on what was tested need not be a restriction on where a phenomenon exists.",
+    "example": "We evaluated the procedure only in rural schools.",
+    "basis": [
+      "C35",
+      "L11"
+    ],
+    "aliases": [
+      "只有",
+      "仅限",
+      "only",
+      "否定范围",
+      "范围",
+      "scope"
+    ]
+  },
+  {
+    "id": "T111",
+    "profile": "evidence",
+    "zh": "可以",
+    "en": "can, may or was able to",
+    "when": "Identify ability, permission, observed success or tentative use.",
+    "avoid": "“Will” adds a prediction where only a possibility was intended.",
+    "example": "The tool can import plain-text files.",
+    "basis": [
+      "C28",
+      "C40"
+    ],
+    "aliases": [
+      "能够",
+      "可",
+      "can"
+    ]
+  },
+  {
+    "id": "T112",
+    "profile": "evidence",
+    "zh": "目的在于",
+    "en": "to or was designed to",
+    "when": "Use for a purpose that may or may not have been achieved.",
+    "avoid": "“Thereby improving” can convert intent to observed impact.",
+    "example": "We reordered the options to reduce scrolling.",
+    "basis": [
+      "C07",
+      "C38"
+    ],
+    "aliases": [
+      "旨在",
+      "以便",
+      "designed to"
+    ]
+  },
+  {
+    "id": "T113",
+    "profile": "evidence",
+    "zh": "潜在机制",
+    "en": "one possible explanation is",
+    "when": "Name the observation the explanation addresses and its evidential status.",
+    "avoid": "A sequence in time alone cannot identify a mechanism.",
+    "example": "One possible explanation for the delay is limited seating.",
+    "basis": [
+      "C40",
+      "C58"
+    ],
+    "aliases": [
+      "原因",
+      "机制",
+      "explanation"
+    ]
+  },
+  {
+    "id": "T114",
+    "profile": "evidence",
+    "zh": "算术贡献",
+    "en": "accounted for in the decomposition",
+    "when": "Describe the contribution under the specified accounting identity.",
+    "avoid": "A decomposition alone cannot identify the cause of a change.",
+    "example": "The hours component accounted for half of the estimated change in output.",
+    "basis": [
+      "C52"
+    ],
+    "aliases": [
+      "分解",
+      "贡献",
+      "decomposition"
+    ]
+  },
+  {
+    "id": "T115",
+    "profile": "evidence",
+    "zh": "根据受访者",
+    "en": "participants described or reported",
+    "when": "Keep the speaker, the reported experience and its scope visible.",
+    "avoid": "An interview account is distinct from a direct measurement of the environment.",
+    "example": "Several participants described the room as quieter.",
+    "basis": [
+      "C57",
+      "L23"
+    ],
+    "aliases": [
+      "访谈",
+      "自述",
+      "reported"
+    ]
+  },
+  {
+    "id": "T116",
+    "profile": "evidence",
+    "zh": "既有研究",
+    "en": "previous work or an earlier study",
+    "when": "Match the number and type of sources to the supported proposition.",
+    "avoid": "“Studies agree” asserts agreement beyond a single source.",
+    "example": "An earlier study reported a different seasonal pattern.",
+    "basis": [
+      "C59",
+      "L10"
+    ],
+    "aliases": [
+      "前人研究",
+      "文献报道",
+      "prior work"
+    ]
+  },
+  {
+    "id": "T117",
+    "profile": "evidence",
+    "zh": "研究空白",
+    "en": "remains unclear whether",
+    "when": "State the unresolved distinction within the reviewed evidence.",
+    "avoid": "“No study has ever” requires much stronger search coverage.",
+    "example": "Whether the pattern persists in winter remains unclear.",
+    "basis": [
+      "C35",
+      "L02"
+    ],
+    "aliases": [
+      "尚不清楚",
+      "尚不明确",
+      "gap",
+      "研究不足",
+      "空白"
+    ]
+  },
+  {
+    "id": "T118",
+    "profile": "evidence",
+    "zh": "局限",
+    "en": "limits inference about",
+    "when": "Connect a design or measurement constraint to the affected judgment.",
+    "avoid": "A generic call for more work can obscure the specific consequence.",
+    "example": "The short follow-up limits inference about persistence.",
+    "basis": [
+      "C35",
+      "L11"
+    ],
+    "aliases": [
+      "局限性",
+      "限制",
+      "limitation",
+      "研究局限",
+      "limitations"
+    ]
+  },
+  {
+    "id": "T119",
+    "profile": "evidence",
+    "zh": "一致",
+    "en": "consistent with",
+    "when": "Use when a finding is compatible with a stated explanation or earlier report.",
+    "avoid": "Compatibility alone does not uniquely identify a mechanism.",
+    "example": "The pattern is consistent with seasonal demand.",
+    "basis": [
+      "C40",
+      "L13"
+    ],
+    "aliases": [
+      "与既往一致",
+      "解释",
+      "consistent"
+    ]
+  },
+  {
+    "id": "T120",
+    "profile": "evidence",
+    "zh": "结论强度",
+    "en": "retain the supported degree of certainty",
+    "when": "Distinguish a fact, a model estimate and a proposed interpretation.",
+    "avoid": "Excessive hedging can obscure an established result as readily as overclaiming can distort it.",
+    "example": "Both peaks occurred in June. Their timing may reflect school holidays.",
+    "basis": [
+      "C40",
+      "L09",
+      "L10"
+    ],
+    "aliases": [
+      "证据强度",
+      "确定性",
+      "claim strength",
+      "语气",
+      "不确定性",
+      "证据力度",
+      "claim",
+      "certainty"
+    ]
+  },
+  {
+    "id": "T121",
+    "profile": "writing",
+    "zh": "本文",
+    "en": "we, this study or a named subject",
+    "when": "Keep authors as actors when responsibility matters. Lead with the object when it carries the topic.",
+    "avoid": "Repeated “the present study” can delay the new information.",
+    "example": "We coded each response independently.",
+    "basis": [
+      "C11",
+      "L01"
+    ],
+    "aliases": [
+      "本研究",
+      "研究者",
+      "we"
+    ]
+  },
+  {
+    "id": "T122",
+    "profile": "writing",
+    "zh": "进行分析",
+    "en": "analyze or a specific research verb",
+    "when": "Name the action that produced the result when the method is known.",
+    "avoid": "“Conduct an analysis of” can conceal the comparison or calculation.",
+    "example": "We compared response times across shifts.",
+    "basis": [
+      "C01",
+      "C08"
+    ],
+    "aliases": [
+      "开展",
+      "对…进行",
+      "analyze"
+    ]
+  },
+  {
+    "id": "T123",
+    "profile": "writing",
+    "zh": "被动语态",
+    "en": "use the continuing object as subject",
+    "when": "Use passive voice where the object is the established topic and the actor is secondary or known.",
+    "avoid": "Do not remove the actor when who performed the step affects interpretation.",
+    "example": "Each entry was reviewed by two editors.",
+    "basis": [
+      "C11",
+      "L01"
+    ],
+    "aliases": [
+      "主动语态",
+      "语态",
+      "passive",
+      "active",
+      "主动",
+      "被动",
+      "voice"
+    ]
+  },
+  {
+    "id": "T124",
+    "profile": "writing",
+    "zh": "已完成操作",
+    "en": "past tense for completed work",
+    "when": "Use past tense to anchor the action in a completed study.",
+    "avoid": "A definition or a current display can take present tense in the same paragraph.",
+    "example": "We recorded the submission date.",
+    "basis": [
+      "C10"
+    ],
+    "aliases": [
+      "时态",
+      "过去时",
+      "past tense"
+    ]
+  },
+  {
+    "id": "T125",
+    "profile": "writing",
+    "zh": "图中展示",
+    "en": "Figure 2 shows",
+    "when": "Use for a current display if compatible with the chosen style.",
+    "avoid": "Avoid implying a temporal change from a static comparison.",
+    "example": "Figure 2 shows the two score distributions.",
+    "basis": [
+      "C10",
+      "C53"
+    ],
+    "aliases": [
+      "呈现",
+      "现在时",
+      "figure",
+      "shows"
+    ]
+  },
+  {
+    "id": "T126",
+    "profile": "writing",
+    "zh": "前者后者",
+    "en": "repeat a short label when needed",
+    "when": "Use “former” or “latter” only with two clear, nearby candidates.",
+    "avoid": "A long intervening list can make a pronoun harder to decode than a label.",
+    "example": "The travel score was highest.",
+    "basis": [
+      "C18"
+    ],
+    "aliases": [
+      "指代",
+      "former",
+      "latter",
+      "前者",
+      "后者",
+      "代词"
+    ]
+  },
+  {
+    "id": "T127",
+    "profile": "writing",
+    "zh": "该",
+    "en": "this plus a specific noun",
+    "when": "Recover the exact antecedent, especially after a sentence with several actions.",
+    "avoid": "A bare “this” can refer to the procedure, the result or the whole paragraph.",
+    "example": "This delay affected the next assessment.",
+    "basis": [
+      "C17",
+      "C18"
+    ],
+    "aliases": [
+      "这",
+      "指代",
+      "this",
+      "代词",
+      "指代不清",
+      "pronoun"
+    ]
+  },
+  {
+    "id": "T128",
+    "profile": "writing",
+    "zh": "分别",
+    "en": "respectively",
+    "when": "Use only for matching lists in the same order.",
+    "avoid": "A mismatch between numbers of groups and outcomes needs explicit pairs.",
+    "example": "The red and blue samples weighed 2 and 5 grams, respectively.",
+    "basis": [
+      "C19"
+    ],
+    "aliases": [
+      "依次",
+      "并列",
+      "对应"
+    ]
+  },
+  {
+    "id": "T129",
+    "profile": "writing",
+    "zh": "而",
+    "en": "whereas or a new sentence",
+    "when": "Choose a contrast marker when a contrast is intended.",
+    "avoid": "A purely sequential relation needs time wording.",
+    "example": "Visits rose, whereas the share of repeat visits fell.",
+    "basis": [
+      "C46"
+    ],
+    "aliases": [
+      "然而",
+      "对照",
+      "whereas",
+      "对比",
+      "转折"
+    ]
+  },
+  {
+    "id": "T130",
+    "profile": "writing",
+    "zh": "同时",
+    "en": "at the same time, also or while",
+    "when": "Decide whether events overlap in time or two points are being added.",
+    "avoid": "“Meanwhile” can add simultaneity where the source gives another fact.",
+    "example": "The survey also recorded travel time.",
+    "basis": [
+      "C09",
+      "C40"
+    ],
+    "aliases": [
+      "并且",
+      "同时发生",
+      "meanwhile",
+      "while"
+    ]
+  },
+  {
+    "id": "T131",
+    "profile": "writing",
+    "zh": "因此",
+    "en": "therefore or a stated consequence",
+    "when": "Use only if the following statement follows from the preceding material.",
+    "avoid": "A transition cannot supply missing causal evidence.",
+    "example": "The afternoon records were incomplete. We therefore report morning totals alone.",
+    "basis": [
+      "C35",
+      "C58"
+    ],
+    "aliases": [
+      "所以",
+      "从而",
+      "thus",
+      "therefore",
+      "故",
+      "结果",
+      "因而"
+    ]
+  },
+  {
+    "id": "T132",
+    "profile": "writing",
+    "zh": "随着",
+    "en": "as, over or across",
+    "when": "Identify whether the source describes time, ordered levels or a proposed mechanism.",
+    "avoid": "“Because” changes a co-occurrence into an explanation.",
+    "example": "The error rate fell across successive rounds.",
+    "basis": [
+      "C48",
+      "C58"
+    ],
+    "aliases": [
+      "伴随",
+      "随",
+      "as"
+    ]
+  },
+  {
+    "id": "T133",
+    "profile": "writing",
+    "zh": "例如",
+    "en": "such as or for example",
+    "when": "Use for a nonexhaustive illustration that belongs to the stated class.",
+    "avoid": "A complete list may require “the following” instead.",
+    "example": "We included public spaces such as parks and plazas.",
+    "basis": [
+      "C14"
+    ],
+    "aliases": [
+      "包括",
+      "举例",
+      "including"
+    ]
+  },
+  {
+    "id": "T134",
+    "profile": "writing",
+    "zh": "来源于",
+    "en": "from or by",
+    "when": "Use “from” for source material and “by” for a contributor or grouping dimension.",
+    "avoid": "A slash can hide the relation between adjacent nouns.",
+    "example": "We summarized donations by region using records from the archive.",
+    "basis": [
+      "C16"
+    ],
+    "aliases": [
+      "按",
+      "来源",
+      "from"
+    ]
+  },
+  {
+    "id": "T135",
+    "profile": "writing",
+    "zh": "在…方面",
+    "en": "on a named measure or for a stated task",
+    "when": "Identify the property being compared.",
+    "avoid": "“In terms of” is often dispensable once the property is explicit.",
+    "example": "The two groups differed in reading speed.",
+    "basis": [
+      "C17",
+      "C31"
+    ],
+    "aliases": [
+      "就…而言",
+      "表现",
+      "in terms of",
+      "在...方面"
+    ]
+  },
+  {
+    "id": "T136",
+    "profile": "writing",
+    "zh": "与…相比",
+    "en": "higher for A than for B",
+    "when": "Keep both comparison objects at the same level.",
+    "avoid": "Comparing one group’s mean with a whole group is imprecise.",
+    "example": "The mean score was higher for print than for audio.",
+    "basis": [
+      "C19",
+      "C31"
+    ],
+    "aliases": [
+      "比较",
+      "对照",
+      "compared with",
+      "than",
+      "相比",
+      "与...相比",
+      "comparison"
+    ]
+  },
+  {
+    "id": "T137",
+    "profile": "writing",
+    "zh": "可见",
+    "en": "state the observation directly",
+    "when": "Remove an invitation to look when the finding itself is the point.",
+    "avoid": "Keep the locator and uncertainty if either carries meaning.",
+    "example": "Figure 3 shows a second peak in June.",
+    "basis": [
+      "C28"
+    ],
+    "aliases": [
+      "可以看出",
+      "显而易见",
+      "as can be seen"
+    ]
+  },
+  {
+    "id": "T138",
+    "profile": "writing",
+    "zh": "为了简洁",
+    "en": "shorten the framing first",
+    "when": "Remove duplicate purpose or setup while retaining the result and restrictions.",
+    "avoid": "Deleting conditions, negative words or units trades accuracy for brevity.",
+    "example": "We collected records from four libraries over nine months.",
+    "basis": [
+      "C05",
+      "C12",
+      "C22"
+    ],
+    "aliases": [
+      "精简",
+      "压缩",
+      "concise",
+      "英文润色",
+      "缩减字数",
+      "删减",
+      "压缩摘要",
+      "word limit",
+      "shorten"
+    ]
+  },
+  {
+    "id": "T139",
+    "profile": "writing",
+    "zh": "一组指标",
+    "en": "a set of indicators",
+    "when": "Check whether the grammatical subject is the set or the individual indicators.",
+    "avoid": "A neighboring plural noun can attract the wrong verb.",
+    "example": "The set of indicators varies across sites.",
+    "basis": [
+      "C23",
+      "C24",
+      "C25"
+    ],
+    "aliases": [
+      "主谓一致",
+      "单复数",
+      "subject–verb agreement",
+      "缩写",
+      "主语",
+      "agreement"
+    ]
+  },
+  {
+    "id": "T140",
+    "profile": "writing",
+    "zh": "共同修饰",
+    "en": "repeat distinct owners or qualifiers",
+    "when": "Expand each coordinated noun phrase and check who owns each property.",
+    "avoid": "A shared possessive can assign a property to the wrong entity.",
+    "example": "We recorded regional rainfall and soil acidity.",
+    "basis": [
+      "C21",
+      "C22"
+    ],
+    "aliases": [
+      "修饰语",
+      "所有格",
+      "modifier",
+      "并列",
+      "修饰关系",
+      "possessive"
+    ]
+  },
+  {
+    "id": "T141",
+    "profile": "reporting",
+    "zh": "基本信息",
+    "en": "participant or sample characteristics",
+    "when": "Use a heading that names the actual subjects and contents.",
+    "avoid": "A list of identifiers or dates may need a different heading.",
+    "example": "Tutor characteristics",
+    "basis": [
+      "C15"
+    ],
+    "aliases": [
+      "特征",
+      "基本情况",
+      "characteristics"
+    ]
+  },
+  {
+    "id": "T142",
+    "profile": "reporting",
+    "zh": "定义列",
+    "en": "definition or interpretation",
+    "when": "Choose according to whether the cell states a rule or explains a score.",
+    "avoid": "Repeating “score” above an explanatory column hides its function.",
+    "example": "Interpretation of scores",
+    "basis": [
+      "C15",
+      "C42"
+    ],
+    "aliases": [
+      "表头",
+      "列名",
+      "definition"
+    ]
+  },
+  {
+    "id": "T143",
+    "profile": "reporting",
+    "zh": "图注",
+    "en": "figure legend or caption",
+    "when": "Follow the venue's term. Include panel meanings, data units and uncertainty when provided.",
+    "avoid": "A legend alone cannot supply missing definitions for an unseen plot.",
+    "example": "Points show group means. Bars show 95% confidence intervals.",
+    "basis": [
+      "C53",
+      "L17"
+    ],
+    "aliases": [
+      "图例",
+      "caption",
+      "legend",
+      "图标题",
+      "图题",
+      "figure legend",
+      "table note"
+    ]
+  },
+  {
+    "id": "T144",
+    "profile": "reporting",
+    "zh": "误差线",
+    "en": "error bars showing a specified quantity",
+    "when": "Name the plotted uncertainty or spread exactly as defined.",
+    "avoid": "Do not infer SD, SE or a confidence interval from appearance.",
+    "example": "Error bars indicate one standard deviation above and below the mean.",
+    "basis": [
+      "C50",
+      "L15"
+    ],
+    "aliases": [
+      "误差棒",
+      "error bars"
+    ]
+  },
+  {
+    "id": "T145",
+    "profile": "reporting",
+    "zh": "纳入分析",
+    "en": "included in the analysis",
+    "when": "Name the specific outcome and time when denominators vary.",
+    "avoid": "Enrolled, assessed and analyzed counts can differ.",
+    "example": "The final comparison included 48 learners.",
+    "basis": [
+      "C56",
+      "L17"
+    ],
+    "aliases": [
+      "分析集",
+      "人数",
+      "analyzed"
+    ]
+  },
+  {
+    "id": "T146",
+    "profile": "reporting",
+    "zh": "记录",
+    "en": "record",
+    "when": "Use for an indexed entry when describing a search or database.",
+    "avoid": "Two records can point to the same report.",
+    "example": "We removed duplicate records before screening.",
+    "basis": [
+      "L20"
+    ],
+    "aliases": [
+      "条目",
+      "检索记录",
+      "文献检索记录",
+      "records"
+    ]
+  },
+  {
+    "id": "T147",
+    "profile": "reporting",
+    "zh": "报告",
+    "en": "report",
+    "when": "Use for a document describing a study or for a submitted account as locally defined.",
+    "avoid": "A report count alone cannot establish the number of distinct studies or events.",
+    "example": "Three reports described the same experiment.",
+    "basis": [
+      "C55",
+      "L20"
+    ],
+    "aliases": [
+      "报告数",
+      "文献",
+      "report"
+    ]
+  },
+  {
+    "id": "T148",
+    "profile": "reporting",
+    "zh": "研究数",
+    "en": "number of studies",
+    "when": "Count underlying investigations after reports have been linked.",
+    "avoid": "An article count and a study count may differ.",
+    "example": "The review included 16 reports of 12 studies.",
+    "basis": [
+      "L20"
+    ],
+    "aliases": [
+      "研究",
+      "研究数量",
+      "studies",
+      "系统综述"
+    ]
+  },
+  {
+    "id": "T149",
+    "profile": "reporting",
+    "zh": "发文量",
+    "en": "publication output or number of publications",
+    "when": "Use for a publication count under the stated counting rule.",
+    "avoid": "Volume alone does not establish research quality or influence.",
+    "example": "We counted publications by year.",
+    "basis": [
+      "C16",
+      "C37"
+    ],
+    "aliases": [
+      "发表数量",
+      "产出",
+      "publication count"
+    ]
+  },
+  {
+    "id": "T150",
+    "profile": "reporting",
+    "zh": "数据库收录",
+    "en": "indexed in the named database",
+    "when": "Retain the index edition and search dates when given.",
+    "avoid": "A familiar index name may refer to another edition or coverage.",
+    "example": "We searched the index for records dated before June.",
+    "basis": [
+      "C30",
+      "C48"
+    ],
+    "aliases": [
+      "索引",
+      "收录",
+      "indexed"
+    ]
+  },
+  {
+    "id": "T151",
+    "profile": "reporting",
+    "zh": "机构与团队",
+    "en": "institution or research team",
+    "when": "Use the level represented by the record or graph node.",
+    "avoid": "An institution may host multiple teams.",
+    "example": "Each node represents an institution.",
+    "basis": [
+      "C14",
+      "C42"
+    ],
+    "aliases": [
+      "机构",
+      "研究团队",
+      "institution",
+      "team"
+    ]
+  },
+  {
+    "id": "T152",
+    "profile": "reporting",
+    "zh": "共现",
+    "en": "co-occurrence",
+    "when": "State what must appear together and the unit in which it is counted.",
+    "avoid": "A marginal frequency alone cannot give a pairwise count.",
+    "example": "We counted pairs of terms appearing in the same paragraph.",
+    "basis": [
+      "C16",
+      "C54"
+    ],
+    "aliases": [
+      "频次",
+      "共现网络",
+      "cooccurrence",
+      "关键词共现",
+      "关键词"
+    ]
+  },
+  {
+    "id": "T153",
+    "profile": "reporting",
+    "zh": "共被引",
+    "en": "co-citation",
+    "when": "Keep references distinct from relations among them and from a constructed graph.",
+    "avoid": "A list of cited works alone cannot identify co-citation links.",
+    "example": "An edge joined two works cited together in an article.",
+    "basis": [
+      "C14",
+      "C53"
+    ],
+    "aliases": [
+      "共同引用",
+      "co-cited references"
+    ]
+  },
+  {
+    "id": "T154",
+    "profile": "reporting",
+    "zh": "直观性",
+    "en": "clarity or ease of interpretation",
+    "when": "Use for display legibility or interpretation under the evidence given.",
+    "avoid": "A layout change cannot establish greater objectivity.",
+    "example": "We adjusted the spacing to improve readability.",
+    "basis": [
+      "C38"
+    ],
+    "aliases": [
+      "可读性",
+      "直观",
+      "clarity",
+      "图形清晰度",
+      "readability"
+    ]
+  },
+  {
+    "id": "T155",
+    "profile": "reporting",
+    "zh": "伦理审查",
+    "en": "ethics review, approval or exemption",
+    "when": "State the documented decision, its issuer and any identifier as supplied.",
+    "avoid": "An exemption, an approval and a consent waiver are separate facts.",
+    "example": "The statement records the committee’s decision.",
+    "basis": [
+      "C41"
+    ],
+    "aliases": [
+      "伦理批准",
+      "豁免",
+      "ethics approval"
+    ]
+  },
+  {
+    "id": "T156",
+    "profile": "reporting",
+    "zh": "知情同意",
+    "en": "informed consent",
+    "when": "Use only when the documentation supports that procedure and scope.",
+    "avoid": "Willingness to be contacted alone establishes a narrower permission.",
+    "example": "Participants gave informed consent for the interview.",
+    "basis": [
+      "C41"
+    ],
+    "aliases": [
+      "同意",
+      "consent"
+    ]
+  },
+  {
+    "id": "T157",
+    "profile": "reporting",
+    "zh": "数据可用性",
+    "en": "data availability",
+    "when": "Reproduce access conditions, restrictions and repository status faithfully.",
+    "avoid": "“Available on request” creates a commitment if it was never authorized.",
+    "example": "Access requires approval from the archive.",
+    "basis": [
+      "C41",
+      "C60"
+    ],
+    "aliases": [
+      "数据共享",
+      "开放数据",
+      "data sharing"
+    ]
+  },
+  {
+    "id": "T158",
+    "profile": "reporting",
+    "zh": "作者贡献",
+    "en": "author contributions",
+    "when": "Attribute only contributions reported for the named person.",
+    "avoid": "Routine boilerplate may assign work or approval that was never documented.",
+    "example": "One author drafted the questionnaire and another piloted it.",
+    "basis": [
+      "C41",
+      "C59"
+    ],
+    "aliases": [
+      "贡献声明",
+      "contributions"
+    ]
+  },
+  {
+    "id": "T159",
+    "profile": "reporting",
+    "zh": "已修改",
+    "en": "we revised or we clarified",
+    "when": "Use only for an edit confirmed in the revised manuscript.",
+    "avoid": "A proposed change cannot be described as completed.",
+    "example": "We clarified the denominator in the note to Table 2.",
+    "basis": [
+      "L21",
+      "L22"
+    ],
+    "aliases": [
+      "回复审稿人",
+      "修改说明",
+      "revised",
+      "审稿回复",
+      "审稿人",
+      "审稿意见",
+      "rebuttal",
+      "reviewer response"
+    ]
+  },
+  {
+    "id": "T160",
+    "profile": "reporting",
+    "zh": "原已说明",
+    "en": "the original text stated",
+    "when": "Distinguish an existing detail from a new clarification.",
+    "avoid": "A reviewer’s question does not prove the information was absent.",
+    "example": "The original Methods specified the dates. The revision repeats them in the caption.",
+    "basis": [
+      "C56",
+      "L21",
+      "L22"
+    ],
+    "aliases": [
+      "原稿",
+      "审稿意见",
+      "already stated",
+      "回复审稿人"
+    ]
+  },
+  {
+    "id": "T161",
+    "profile": "statistics",
+    "zh": "可信区间",
+    "en": "credible interval (CrI)",
+    "when": "Use for an interval summarizing a posterior distribution when the analysis is Bayesian.",
+    "avoid": "Check the method before translating the Chinese label. Some authors use this wording for a confidence interval.",
+    "example": "The posterior median was 0.8, with a 95% credible interval of 0.5 to 1.1.",
+    "basis": [
+      "L32"
+    ],
+    "aliases": [
+      "贝叶斯可信区间",
+      "CrI",
+      "credible interval",
+      "95%可信区间",
+      "贝叶斯区间",
+      "后验区间"
+    ]
+  },
+  {
+    "id": "T162",
+    "profile": "statistics",
+    "zh": "组间变化差异",
+    "en": "difference in changes between groups",
+    "when": "Use when the two changes are compared directly on the same scale.",
+    "avoid": "Separate significance results within each group do not establish a group difference.",
+    "example": "The mean change was 2 points greater in group A than in group B.",
+    "basis": [
+      "L28"
+    ],
+    "aliases": [
+      "交互作用",
+      "交互效应",
+      "组间差异",
+      "interaction",
+      "difference in changes"
+    ]
+  },
+  {
+    "id": "T163",
+    "profile": "statistics",
+    "zh": "混杂因素",
+    "en": "potential confounder",
+    "when": "Use when the authors give a causal reason for considering a variable a confounder.",
+    "avoid": "A variable included in a model may have been used for a different purpose.",
+    "example": "The analysis treated age as a potential confounder.",
+    "basis": [
+      "L13",
+      "L16"
+    ],
+    "aliases": [
+      "混杂",
+      "confounding",
+      "confounder"
+    ]
+  },
+  {
+    "id": "T164",
+    "profile": "statistics",
+    "zh": "效应量",
+    "en": "effect size or a specific measure of difference",
+    "when": "Name the exact measure and its scale when possible. Retain its direction and reference.",
+    "avoid": "A P value conveys different information. A generic effect size label can hide the scale.",
+    "example": "The standardized mean difference was 0.3.",
+    "basis": [
+      "L14",
+      "L17"
+    ],
+    "aliases": [
+      "效果量",
+      "效应大小",
+      "effect size"
+    ]
+  },
+  {
+    "id": "T165",
+    "profile": "quantities",
+    "zh": "缺失值",
+    "en": "missing value",
+    "when": "Use when an observation was unavailable under the authors’ coding rule.",
+    "avoid": "Zero, missing, below detection and excluded describe different states.",
+    "example": "We marked unanswered items as missing.",
+    "basis": [
+      "C47",
+      "C56",
+      "L17"
+    ],
+    "aliases": [
+      "缺失",
+      "无数据",
+      "missing data",
+      "missing value"
+    ]
+  },
+  {
+    "id": "T166",
+    "profile": "writing",
+    "zh": "冠词",
+    "en": "a, an or the",
+    "when": "Use an indefinite article for an unidentified countable item and the definite article for one the reader can identify.",
+    "avoid": "A specific item can be identifiable on first mention. Countability and generic use also matter.",
+    "example": "We designed a rubric. The rubric contains six items.",
+    "basis": [
+      "L31"
+    ],
+    "aliases": [
+      "定冠词",
+      "不定冠词",
+      "article",
+      "articles"
+    ]
+  },
+  {
+    "id": "T167",
+    "profile": "writing",
+    "zh": "缩写前的冠词",
+    "en": "a or an before an abbreviation",
+    "when": "Use the first pronounced sound under the intended reading.",
+    "avoid": "The initial written letter can suggest the wrong article.",
+    "example": "We recorded an SD of 4 and a median of 18.",
+    "basis": [
+      "C25",
+      "L31"
+    ],
+    "aliases": [
+      "冠词",
+      "an",
+      "a",
+      "abbreviation"
+    ]
+  },
+  {
+    "id": "T168",
+    "profile": "writing",
+    "zh": "大量研究",
+    "en": "many studies or extensive research",
+    "when": "Choose individual studies for a count and research for a body of work.",
+    "avoid": "“Researches” is unusual for an ordinary collection of empirical studies. Magnitude still needs support.",
+    "example": "Many studies examined classroom attendance.",
+    "basis": [
+      "C59",
+      "L31"
+    ],
+    "aliases": [
+      "研究",
+      "不可数名词",
+      "studies",
+      "research"
+    ]
+  },
+  {
+    "id": "T169",
+    "profile": "writing",
+    "zh": "数量",
+    "en": "number of or amount of",
+    "when": "Use number for separately countable items and amount for a mass or measured quantity.",
+    "avoid": "The amount of rainfall and the number of rainy days describe different variables.",
+    "example": "We recorded the amount of rainfall and the number of wet days.",
+    "basis": [
+      "C13",
+      "L31"
+    ],
+    "aliases": [
+      "可数名词",
+      "number of",
+      "amount of"
+    ]
+  },
+  {
+    "id": "T170",
+    "profile": "writing",
+    "zh": "若干与总数",
+    "en": "a number of or the number of",
+    "when": "Use a plural verb for several individuals and a singular verb when the head refers to a count.",
+    "avoid": "A small change in article can change the subject.",
+    "example": "A number of readers responded. The number of responses rose.",
+    "basis": [
+      "C24",
+      "C25",
+      "L31"
+    ],
+    "aliases": [
+      "主谓一致",
+      "the number of",
+      "a number of"
+    ]
+  },
+  {
+    "id": "T171",
+    "profile": "writing",
+    "zh": "每一项",
+    "en": "each of the items",
+    "when": "Use singular agreement when “each” itself is the subject of the clause.",
+    "avoid": "In “the items each carry a label”, the plural noun is the subject.",
+    "example": "Each of the items carries a label.",
+    "basis": [
+      "C24",
+      "L31"
+    ],
+    "aliases": [
+      "每个",
+      "主谓一致",
+      "each of"
+    ]
+  },
+  {
+    "id": "T172",
+    "profile": "writing",
+    "zh": "介于",
+    "en": "ranged from A to B or was between A and B",
+    "when": "Use the first form to report endpoints of a range and the second for a bounded value or interval.",
+    "avoid": "Mixing “between” with “to” obscures the pair. A range does not imply a change over time.",
+    "example": "Scores ranged from 12 to 19 points.",
+    "basis": [
+      "C34",
+      "C48"
+    ],
+    "aliases": [
+      "范围",
+      "range from",
+      "between"
+    ]
+  },
+  {
+    "id": "T173",
+    "profile": "writing",
+    "zh": "低于与更少",
+    "en": "lower, fewer or less",
+    "when": "Attach lower to a level, fewer to counted items and less to an uncounted amount where appropriate.",
+    "avoid": "A lower rate can coincide with a larger count. Identify the variable first.",
+    "example": "The second round had fewer submissions but a higher response rate.",
+    "basis": [
+      "C46",
+      "L31"
+    ],
+    "aliases": [
+      "较低",
+      "更少",
+      "fewer",
+      "less",
+      "lower"
+    ]
+  },
+  {
+    "id": "T174",
+    "profile": "writing",
+    "zh": "改善",
+    "en": "improved or a directional verb",
+    "when": "Use “improved” for a supported favorable change on the defined criterion. Otherwise state the direction.",
+    "avoid": "A higher value can be undesirable on an error scale.",
+    "example": "Mean error fell from 5 to 3 points.",
+    "basis": [
+      "C31",
+      "C38"
+    ],
+    "aliases": [
+      "提高",
+      "提升",
+      "improve",
+      "better"
+    ]
+  },
+  {
+    "id": "T175",
+    "profile": "writing",
+    "zh": "增加到两倍",
+    "en": "doubled or rose to twice the reference",
+    "when": "Use only when the final value equals twice a positive baseline.",
+    "avoid": "“Increased by twice” can be read as an additional two baseline amounts.",
+    "example": "The weekly count doubled from 12 to 24.",
+    "basis": [
+      "C34"
+    ],
+    "aliases": [
+      "翻倍",
+      "加倍",
+      "double",
+      "doubled"
+    ]
+  },
+  {
+    "id": "T176",
+    "profile": "writing",
+    "zh": "未必",
+    "en": "does not necessarily",
+    "when": "Use to qualify whether an inference follows in all cases.",
+    "avoid": "“Does not” alone can categorically deny a relationship.",
+    "example": "A longer answer does not necessarily contain more information.",
+    "basis": [
+      "C36",
+      "L10"
+    ],
+    "aliases": [
+      "不一定",
+      "not necessarily"
+    ]
+  },
+  {
+    "id": "T177",
+    "profile": "writing",
+    "zh": "独立完成",
+    "en": "independently or separately",
+    "when": "Use “independently” when people made their own assessments without consultation at the relevant stage.",
+    "avoid": "Different sessions alone cannot establish independent judgments or statistical independence.",
+    "example": "The two readers scored each essay independently before meeting.",
+    "basis": [
+      "C43"
+    ],
+    "aliases": [
+      "独立",
+      "independently",
+      "separately"
+    ]
+  },
+  {
+    "id": "T178",
+    "profile": "writing",
+    "zh": "段落衔接",
+    "en": "repeat the topic or name the link",
+    "when": "Continue the reader’s current subject or state the genuine contrast between clauses.",
+    "avoid": "Adding a transition mechanically can imply causation or contrast without evidence.",
+    "example": "Each reader received a booklet. The booklet contained six passages.",
+    "basis": [
+      "C04",
+      "C11",
+      "L01"
+    ],
+    "aliases": [
+      "衔接",
+      "连贯性",
+      "cohesion",
+      "coherence"
+    ]
+  },
+  {
+    "id": "T179",
+    "profile": "reporting",
+    "zh": "文献综述",
+    "en": "literature review or systematic review",
+    "when": "Use the authors’ stated review type and the methods they actually describe.",
+    "avoid": "A database search alone does not establish a systematic review.",
+    "example": "We reviewed prior studies of travel diaries.",
+    "basis": [
+      "L20",
+      "C59"
+    ],
+    "aliases": [
+      "系统综述",
+      "叙述性综述",
+      "literature review",
+      "systematic review"
+    ]
+  },
+  {
+    "id": "T180",
+    "profile": "reporting",
+    "zh": "关键词",
+    "en": "keywords or search terms",
+    "when": "Use keywords for assigned descriptors and search terms for expressions used to query a source.",
+    "avoid": "Author keywords, database indexing terms and query strings can differ.",
+    "example": "We compared author keywords with terms used in the search.",
+    "basis": [
+      "C16",
+      "C30"
+    ],
+    "aliases": [
+      "关键词共现",
+      "检索词",
+      "keywords",
+      "search terms"
+    ]
+  }
+]

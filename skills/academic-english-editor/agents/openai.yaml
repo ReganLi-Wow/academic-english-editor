@@ -1,0 +1,6 @@
+interface:
+  display_name: "Academic English Editor v3.0.2"
+  short_description: "Polish research writing and protect the author's meaning"
+  default_prompt: "Use $academic-english-editor to translate or polish this passage in academic English. Preserve the evidence and flag only unresolved changes in meaning."
+policy:
+  allow_implicit_invocation: true

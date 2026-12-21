@@ -1,91 +1,121 @@
 # Academic English Editor
 
-**Academic editing · Chinese-to-English translation · Manuscript revision review**　|　[简体中文](README.md)
+**A skill for polishing research papers and translating Chinese manuscripts into English** · [简体中文](README.md)
 
-A copyeditor corrected *was* to *were* and deleted *may* in the same passage. Which edits should you accept?
+I built this skill from a close reading of **six professionally edited manuscripts**. Give it a sentence that feels awkward, a paragraph that is hard to follow, or an entire paper with tables, figure captions and a response letter. Specify how much you want changed and whether you want the reasoning behind the edits.
 
-Academic English Editor turns lessons from reviewing professional edits into an AI skill. Give it a passage to translate or polish, or supply both versions to see which changes help a reader and which could alter your claim.
+[**Download the skill ZIP**](https://github.com/ReganLi-Wow/academic-english-editor/releases/download/v3.1.0/academic-english-editor-v3.1.0.zip) · [Install](#install) · [Try a prompt](#try-a-prompt) · [Follow a worked example](skills/academic-english-editor/references/walkthrough.md)
 
-**[Download v3.0.2 (ZIP)](https://github.com/ReganLi-Wow/academic-english-editor/releases/download/v3.0.2/academic-english-editor-v3.0.2.zip)** · [Install](#install) · [Try it](#try-it) · [Release notes](https://github.com/ReganLi-Wow/academic-english-editor/releases/tag/v3.0.2)
+## How it was developed
 
-## One passage, two decisions
+The starting material consisted of six Word documents with tracked changes. I read **43 comments** alongside the passages they referred to and examined **524 paragraph locations with text changes**. I wanted to know how editors made actions easier to follow, moved details closer to what they described and chose technical terms in context.
 
-| Teaching example | Text |
+I collected **39 before-and-after comparisons** and examined **22 cases in depth**. Some cases address the same editorial problem. A paragraph can contain several edits, and a change in wording need not reflect an error.
+
+The first reference bank contained 95 contextual term choices and 24 patterns. Subsequent writing tasks, research papers and reporting guidance helped extend that material. The release uses newly written teaching examples. The manuscripts, comments and tracked changes remain private.
+
+## What the skill does
+
+### Polish an English sentence
+
+**Draft**
+
+> An assessment of the clarity of each essay was carried out independently by two reviewers.
+
+**Polished**
+
+> Two reviewers independently assessed the clarity of each essay.
+
+Putting the reviewers first and replacing *an assessment … was carried out* with *assessed* reduces the sentence from 15 words to 9. It still says who worked independently, what they assessed and which essays they assessed.
+
+### Organize a methods paragraph
+
+The draft moves from writing to scoring, back to revision and then back to scoring. The edited paragraph groups actions by who performed them.
+
+> Students wrote a first draft, received written feedback, and revised their essays. Two reviewers scored both versions of each essay without knowing which was the first draft.
+
+[See the original paragraph, a lighter edit and the prompts behind both versions.](skills/academic-english-editor/references/walkthrough.md)
+
+### Translate a result from Chinese
+
+> 80 篇作文中，52 篇在修改后得分提高，20 篇得分不变，8 篇得分下降。
+
+> Of the 80 essays, 52 scored higher after revision, 20 scored the same, and 8 scored lower.
+
+The counts refer to essays. The number of students is unknown.
+
+### Adapt a term or caption to its context
+
+In a model evaluation, 效果 may refer to *predictive performance*. In a study asking whether a course meets its goals in routine teaching, *effectiveness* may fit. The terminology bank records when each choice applies.
+
+A figure caption can also tell readers what a mark represents.
+
+> Figure 1. Essay scores before and after revision. Each line connects the two scores for one of the 80 essays.
+
+## Tasks you can give it
+
+| Task | Example request |
 | --- | --- |
-| Draft | The two groups **was** tested on different days. This **may explain** the difference in scores. |
-| Proposed edit | The two groups **were** tested on different days. This **explains** the difference in scores. |
-| Suggested revision | The two groups **were** tested on different days. This **may explain** the difference in scores. |
-
-The plural subject requires *were*. The test dates are known. Their role in the score difference is still a hypothesis, so keep *may*.
+| Proofread or polish | Fix grammar only, or rewrite awkward sentences while preserving my voice. |
+| Translate | Express the Chinese argument in natural English. Preserve the units, comparisons and uncertainty. |
+| Edit a full paper | Check that the methods address the question and that the abstract, results and figures agree. |
+| Condense an abstract | Meet the journal's word limit and retain the key estimate and its interval. |
+| Write a caption | Explain the groups, units, abbreviations and visual encodings. |
+| Respond to reviewers | Compare the response letter with the revised passages and flag promises that still need support. |
 
 ## Install
 
-Choose one method. Ordinary editing requires a compatible AI client. The optional command-line helpers run separately.
+For Codex, choose one of these methods.
 
-1. [Download the skill ZIP](https://github.com/ReganLi-Wow/academic-english-editor/releases/download/v3.0.2/academic-english-editor-v3.0.2.zip) and extract it. Keep the entire `academic-english-editor` directory.
-2. For Codex, place the directory in `.agents/skills/` in your project or in `~/.agents/skills/` for personal use.
-3. Check that `academic-english-editor/SKILL.md` sits alongside `references/`, `scripts/` and `agents/`. Reopen the session or restart the client if needed.
+**Download the ZIP.** [Extract the archive](https://github.com/ReganLi-Wow/academic-english-editor/releases/download/v3.1.0/academic-english-editor-v3.1.0.zip) and place the complete `academic-english-editor` folder in your project's `.agents/skills/` directory. To use it across projects, use `~/.agents/skills/` instead.
 
-With Node.js and Git installed, you can also use the [Skills CLI](https://github.com/vercel-labs/skills) from the target project to select this version for Codex.
+```text
+.agents/skills/academic-english-editor/
+├── SKILL.md
+├── agents/
+├── references/
+└── scripts/
+```
+
+**Use the command line.** If Node.js and Git are available, run the [Skills CLI](https://github.com/vercel-labs/skills) from the target project.
 
 ```sh
-npx skills add ReganLi-Wow/academic-english-editor@v3.0.2 --skill academic-english-editor -a codex
+npx skills add ReganLi-Wow/academic-english-editor --skill academic-english-editor -a codex
 ```
 
-For other [Agent Skills](https://agentskills.io/specification) clients, follow their instructions for installing and invoking the [skill directory](skills/academic-english-editor/).
+Reopen the session and invoke `$academic-english-editor`. For other [Agent Skills](https://agentskills.io/specification) clients, follow the client's instructions for installing the [skill directory](skills/academic-english-editor/).
 
-## Try it
-
-Paste this example into Codex.
+## Try a prompt
 
 ```text
-$academic-english-editor Compare these two versions. Give the final wording first. Explain the two changes separately. The test dates are known, but the reason for the score difference is uncertain.
-Draft — The two groups was tested on different days. This may explain the difference in scores.
-Edit — The two groups were tested on different days. This explains the difference in scores.
+$academic-english-editor
+Polish this sentence from the Methods section. Preserve the facts and technical terms. Give the final text first, then explain the most important change in one sentence.
+An assessment of the clarity of each essay was carried out independently by two reviewers.
 ```
 
-For translation, specify how much explanation you want.
+For a clean copy, ask for the edited text only. For a longer paper, supply the relevant passages, approved terminology, figures and journal requirements.
 
-```text
-$academic-english-editor Translate into academic English. Return the translation only.
-两组平均得分相差 2 分，差异无统计学意义。
-```
+## Resources
 
-> The mean scores differed by 2 points. The difference was not statistically significant.
-
-The source leaves the direction open. Reporting a nonsignificant difference does not establish equivalence.
-
-### More ways to use the skill
-
-- **Light editing** — `$academic-english-editor Correct grammar and ambiguity. Preserve my voice. Return only the edited passage.`
-- **Word limit** — `$academic-english-editor Cut this abstract to 180 words. Keep the main estimate, interval and comparator. Give the final word count.`
-- **Terminology** — `$academic-english-editor Explain how to translate 一致性 for two raters and for items within a scale. State the condition for each term.`
-- **Peer review** — `$academic-english-editor Compare the reviewer comment, draft response and revised passage. Flag any promised change you cannot find.`
-
-## Contents
-
-| Resource | When to use it |
+| Resource | What you will find |
 | --- | --- |
-| [60 original practice cases](skills/academic-english-editor/references/cases.md) | Accept, adapt or decline proposed edits |
-| [180 term decisions and 48 patterns](skills/academic-english-editor/references/choices.md) | Choose words and sentence structures in context |
-| [Section guide](skills/academic-english-editor/references/sections.md) | Revise titles, abstracts, captions and replies to reviewers |
-| [32 source notes](skills/academic-english-editor/references/evidence.md) · [36 review tasks](skills/academic-english-editor/references/evaluation.md) | Inspect the basis of a recommendation and evaluate model output |
+| [A worked manuscript example](skills/academic-english-editor/references/walkthrough.md) | Prompts and sample outputs across a single fictional study |
+| [60 original practice cases](skills/academic-english-editor/references/cases.md) | Context, proposed wording, reasons and limitations |
+| [180 term decisions and 48 patterns](skills/academic-english-editor/references/choices.md) | Chinese search cues, English choices, conditions and examples |
+| [Section guide](skills/academic-english-editor/references/sections.md) | Titles, abstracts, methods, results, discussions and reviewer replies |
+| [32 source notes](skills/academic-english-editor/references/evidence.md) | Research articles, reporting guidance and the scope of each source |
+| [36 review tasks](skills/academic-english-editor/references/evaluation.md) | Example assignments for evaluating model behavior |
 
-### Optional local helpers
-
-Run these from the installed skill directory with Python 3.9+ and the standard library. For comparison, supply two UTF-8 plain-text files.
+The editing and translation guidance works without Python. Optional local helpers use the standard library in Python 3.9 or later. Run them from the skill directory. Numeric comparison takes two UTF-8 plain-text files.
 
 ```sh
-python -X utf8 scripts/lookup_terms.py --query agreement
+python -X utf8 scripts/lookup_terms.py --query 效果
 python -X utf8 scripts/compare_numbers.py source.txt revision.txt
-python -B -X utf8 scripts/check_resources.py
 ```
 
-If a revision assigns 40% to group B and 50% to group A instead of the reverse, the same numbers still appear. The comparison can report a clean match. Check the group, time and unit behind each value yourself. Resource checks cover file integrity and script behavior only.
+The same numbers can still be assigned to the wrong groups. Authors should verify the research design, results and conclusions. Before using unpublished material, check your institution's requirements and your AI client's data practices. Use fictional examples in public issues.
 
-**Before using unpublished text**, review your AI client's data practices and your institution's requirements. Use fictional examples in public issues. All illustrative passages and figures in this release were written for teaching.
-
-[Skill instructions](skills/academic-english-editor/SKILL.md) · [User guide](skills/academic-english-editor/README.md) · [Changelog](skills/academic-english-editor/CHANGELOG.md) · [SHA-256 checksum](https://github.com/ReganLi-Wow/academic-english-editor/releases/download/v3.0.2/academic-english-editor-v3.0.2.zip.sha256)
+[User guide](skills/academic-english-editor/README.md) · [Changelog](skills/academic-english-editor/CHANGELOG.md) · [Release assets and checksum](https://github.com/ReganLi-Wow/academic-english-editor/releases/latest)
 
 ## 关于我们
 

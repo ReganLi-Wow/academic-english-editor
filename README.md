@@ -1,94 +1,129 @@
 # Academic English Editor
 
-**学术英文润色 · 中文论文英译 · 修订稿复核**　｜　[English](README.en.md)
+**一款用于英文论文润色和中文论文英译的 AI Skill**　·　[English](README.en.md)
 
-论文润色稿把 `was` 改成了 `were`，又删掉了 `may`。这两处改动，值得一起接受吗？
+我把 **6 份专业英文润色稿** 里的编辑经验整理成了这个 Skill。你可以让它润色一句英文、把中文稿译成学术英语，也可以交给它一段方法、一篇摘要或整篇论文，连同术语、图表和审稿回复一起处理。
 
-我把复盘专业英文润色稿时积累的判断方法，整理成了一个 AI Skill。把原稿和修订稿一起交给它，可以逐处判断哪些修改解决了阅读问题，哪些会改变论文的结论。
+[**下载完整 Skill（ZIP）**](https://github.com/ReganLi-Wow/academic-english-editor/releases/download/v3.1.0/academic-english-editor-v3.1.0.zip)　·　[安装方法](#安装方法)　·　[试用示例](#试用示例)　·　[完整演示](skills/academic-english-editor/references/walkthrough.md)
 
-**[下载 v3.0.2 安装包（ZIP）](https://github.com/ReganLi-Wow/academic-english-editor/releases/download/v3.0.2/academic-english-editor-v3.0.2.zip)**　·　[安装](#安装)　·　[试用](#试用)　·　[版本与校验](https://github.com/ReganLi-Wow/academic-english-editor/releases/tag/v3.0.2)
+## 它是怎么做出来的
 
-## 同一句话，分开看两处改动
+最初的材料是 6 份带修订记录的 Word 文件。整理时，我把批注和对应的正文放在一起看，追踪编辑怎样把句子写短、怎样安排一段话的顺序，以及同一个中文词在不同语境下为什么要换一种译法。
 
-| 教学示例 | 英文 |
+| 整理过程 | 实际内容 |
 | --- | --- |
-| 原稿 | The two groups **was** tested on different days. This **may explain** the difference in scores. |
-| 润色稿 | The two groups **were** tested on different days. This **explains** the difference in scores. |
-| 建议定稿 | The two groups **were** tested on different days. This **may explain** the difference in scores. |
+| 逐份阅读 | 6 份专业润色稿，43 条批注，524 个有文字变化的段落位置 |
+| 对照分析 | 整理出 39 组修订前后对照，对 22 个典型案例做了深入分析 |
+| 提炼方法 | 最初形成 95 条带语境的术语选择和 24 条句式，随后结合新的写作任务、论文和写作规范继续扩充 |
 
-主语 `groups` 是复数，应该用 `were`。两组在不同日期参加测试，这一点已知。日期能否解释分数差异，现有材料只提出了一种可能，所以保留 `may`。
+524 统计的是文字发生变化的位置。一个段落中可能有多处修改，也可能只是调整了语序。对照与深析会涉及同一个问题，两项数量不宜相加。
 
-## 安装
+公开版保留了从中提炼的方法。下文和安装包里的例句均为教学重新编写，原稿、批注和原始修订记录均未收录。
 
-选一种方式即可。常规润色和翻译只需要支持 Skill 的 AI 客户端。
+## 试用示例
 
-### 直接下载
+用一项虚构的作文研究，看看它怎样处理论文里的不同部分。下列英文是示例写法，实际输出会随上下文和所用模型变化。
 
-1. [下载并解压安装包](https://github.com/ReganLi-Wow/academic-english-editor/releases/download/v3.0.2/academic-english-editor-v3.0.2.zip)。保留完整的 `academic-english-editor` 文件夹。
-2. 以 Codex 为例，将这个文件夹放进项目的 `.agents/skills/`。如需在多个项目中使用，可放进个人目录 `~/.agents/skills/`。
-3. 确认 `SKILL.md` 直接位于 `academic-english-editor` 内，旁边有 `references`、`scripts` 和 `agents` 文件夹。若客户端没有识别到，请重新打开会话或重启客户端。
+### 1. 英文润色，先把动作写清楚
 
-### 用命令安装
+**原句**
 
-已装好 Node.js 和 Git 的用户，可以在目标项目中运行 [Skills CLI](https://github.com/vercel-labs/skills) 命令。它会选择 v3.0.2 的 Codex 项目安装方式。
+> An assessment of the clarity of each essay was carried out independently by two reviewers.
 
-```sh
-npx skills add ReganLi-Wow/academic-english-editor@v3.0.2 --skill academic-english-editor -a codex
-```
+**润色后**
 
-其他客户端可按其 [Agent Skills](https://agentskills.io/specification) 安装说明，使用同一个[技能目录](skills/academic-english-editor/)。调用方式以客户端为准。
+> Two reviewers independently assessed the clarity of each essay.
 
-## 试用
+原句用了 15 个词。把 `An assessment … was carried out` 改成一个动词 `assessed`，再把评阅人放回主语位置，9 个词就说清楚了。两名评阅人、独立评阅、每篇作文和评价内容都保留了下来。
 
-在 Codex 里复制下面这一段，就能试试开头的例子。所有例句和数据均为教学示例。
+### 2. 方法段落，按研究过程组织信息
+
+原稿先写学生交初稿，接着跳到评分，又回头解释学生什么时候修改。把写作和评分各放进一句，读者就能顺着过程读下去。
+
+> Students wrote a first draft, received written feedback, and revised their essays. Two reviewers scored both versions of each essay without knowing which was the first draft.
+
+[查看完整原段、两种改写和具体提示词](skills/academic-english-editor/references/walkthrough.md)
+
+### 3. 中文论文英译，保留每个数字对应的对象
+
+> 80 篇作文中，52 篇在修改后得分提高，20 篇得分不变，8 篇得分下降。
+
+> Of the 80 essays, 52 scored higher after revision, 20 scored the same, and 8 scored lower.
+
+这里统计的是作文篇数。把 `essays` 换成 `students`，读者会以为研究记录了 80 名学生的情况。
+
+### 4. 术语和图注，按用途选词
+
+写“模型的预测效果”时，可以用 `predictive performance`。写“课程在日常教学中的实施效果”时，如果评价的是课程在真实使用条件下能否达到预期目标，可以用 `effectiveness`。术语表里给出了适用条件、常见误用和例句。
+
+给它图中元素的含义，还可以生成能独立阅读的图注。
+
+> Figure 1. Essay scores before and after revision. Each line connects the two scores for one of the 80 essays.
+
+## 可以交给它哪些工作
+
+| 任务 | 可以直接提出的要求 |
+| --- | --- |
+| 英文校对与润色 | 只改语法，或在保留原意和语气的前提下改写生硬句子 |
+| 中文论文英译 | 按英文表达习惯重组信息，保留对象、时间、比较方向、数值和限定条件 |
+| 段落与全文 | 调整方法和结果的叙述顺序，核对摘要、正文和图表是否一致 |
+| 摘要与题目 | 按目标期刊要求压缩字数，保留主要发现及其不确定性 |
+| 图注与表注 | 交代分组、单位、图例和缩写，让读者能看懂图表 |
+| 审稿回复与修订复核 | 对照审稿意见和正文，核查回复里提到的修改是否已经落实 |
+
+## 安装方法
+
+以 Codex 为例，以下两种方式任选一种。
+
+**下载 ZIP。** [下载并解压安装包](https://github.com/ReganLi-Wow/academic-english-editor/releases/download/v3.1.0/academic-english-editor-v3.1.0.zip)，将完整的 `academic-english-editor` 文件夹放到项目的 `.agents/skills/` 目录。如需跨项目使用，可放在个人目录 `~/.agents/skills/`。安装好以后，目录结构如下。
 
 ```text
-$academic-english-editor 请对照两版英文。先给建议定稿，再分别说明两处修改是否值得接受。现有证据只说明两组测试日期不同，原因尚未确定。
-原稿：The two groups was tested on different days. This may explain the difference in scores.
-润色稿：The two groups were tested on different days. This explains the difference in scores.
+.agents/skills/academic-english-editor/
+├── SKILL.md
+├── agents/
+├── references/
+└── scripts/
 ```
 
-### 中文论文英译
-
-```text
-$academic-english-editor 请译成学术英语，只给译文。两组平均得分相差 2 分，差异无统计学意义。
-```
-
-> The mean scores differed by 2 points. The difference was not statistically significant.
-
-原文没有写哪组得分高。译文保留这个信息边界，也没有把差异无统计学意义解释成两组等效。
-
-### 按任务控制改动幅度
-
-- **单句润色**　`$academic-english-editor 只改语法和会造成误读的措辞。保留我的语气，直接给英文。`
-- **摘要压缩**　`$academic-english-editor 将这份摘要压到 180 个英文词以内，保留主要估计值、区间和比较对象。报告词数。`
-- **术语选择**　`$academic-english-editor 文中有两名评分者，也有一份多题量表。请分别说明“一致性”怎么译，列出判断依据。`
-- **回复审稿人**　`$academic-english-editor 对照意见、回复草稿和实际修订，标出哪些承诺在正文里还找不到依据。`
-
-## 包里有什么
-
-| 内容 | 用法 |
-| --- | --- |
-| [60 个原创教学案例](skills/academic-english-editor/references/cases.md) | 对照原意、改法与取舍理由，学习怎样处理一句话里的多处修改 |
-| [180 条术语选择与 48 条句式](skills/academic-english-editor/references/choices.md) | 结合语境选词，查看适用条件和容易混淆的表达 |
-| [章节与审稿回复](skills/academic-english-editor/references/sections.md) | 分别处理标题、摘要、图表说明、正文和回复信 |
-| [32 条资料说明](skills/academic-english-editor/references/evidence.md) · [36 道行为测试](skills/academic-english-editor/references/evaluation.md) | 追溯规则依据，复核输出是否忠实于原稿 |
-
-### 可选的本地工具
-
-进入 `academic-english-editor` 技能目录。以下脚本使用 Python 3.9 或更新版本的标准库。数字对照需要自行准备两份 UTF-8 纯文本。
+**使用命令行。** 已安装 Node.js 和 Git 的用户，可以在项目中运行 [Skills CLI](https://github.com/vercel-labs/skills)。
 
 ```sh
-python -X utf8 scripts/lookup_terms.py --query 一致性
+npx skills add ReganLi-Wow/academic-english-editor --skill academic-english-editor -a codex
+```
+
+重新打开会话后，在 Codex 输入 `$academic-english-editor`，接上任务和原文。其他支持 [Agent Skills](https://agentskills.io/specification) 的客户端可按各自的安装方式使用[完整技能目录](skills/academic-english-editor/)。
+
+## 复制这段就能试
+
+```text
+$academic-english-editor
+请润色下面这句论文方法部分的英文。保留原意和专业术语，先给定稿，再用一句中文解释最重要的修改。
+An assessment of the clarity of each essay was carried out independently by two reviewers.
+```
+
+如果只想拿到英文，可以直接说“只给润色后的英文”。处理整篇论文时，建议附上已定稿的术语、目标期刊的要求和相关图表。
+
+## 公开版包含什么
+
+| 资源 | 内容 |
+| --- | --- |
+| [贯穿一篇小型研究的完整演示](skills/academic-english-editor/references/walkthrough.md) | 从原句、段落到摘要、图注、术语和回复信 |
+| [60 个新编教学案例](skills/academic-english-editor/references/cases.md) | 原句、背景、改写、理由及适用边界 |
+| [180 条术语选择和 48 条句式](skills/academic-english-editor/references/choices.md) | 语境、适用条件、易混表达与例句 |
+| [论文章节写作指南](skills/academic-english-editor/references/sections.md) | 标题、摘要、方法、结果、讨论和审稿回复 |
+| [32 条文献与资料说明](skills/academic-english-editor/references/evidence.md) | 具体方法、写作规范、适用范围和阅读说明 |
+| [36 道行为测试题](skills/academic-english-editor/references/evaluation.md) | 供使用者和维护者检查模型输出 |
+
+普通润色和翻译无需安装 Python。可选的本地工具用 Python 3.9 及以上版本的标准库即可运行。在技能目录内可以检索术语，或比较两份 UTF-8 纯文本中的数字表达。
+
+```sh
+python -X utf8 scripts/lookup_terms.py --query 效果
 python -X utf8 scripts/compare_numbers.py source.txt revision.txt
-python -B -X utf8 scripts/check_resources.py
 ```
 
-假设原稿写 A 组 40%、B 组 50%，修订稿把两组数值对调。两边仍然都有 40% 和 50%，脚本就可能没有提示。请把每个数字连同组别、时间和单位一起复核。资源检查的结果只说明文件和脚本通过了相应检查。
+数字相同也可能对应了错误的组别。涉及研究设计、数据和结论的内容仍需作者确认。处理未发表材料前，请先了解所用 AI 客户端的数据处理方式及所在机构的要求。公开反馈请使用虚构示例。
 
-**处理未发表稿件前**，请先确认所用客户端的数据处理方式和所在机构的要求。示例可以直接试用。反馈问题时，请用虚构数据复现，避免将未发表内容放入公开 Issue。
-
-[查看 SKILL.md](skills/academic-english-editor/SKILL.md)　·　[完整使用指南](skills/academic-english-editor/README.md)　·　[更新记录](skills/academic-english-editor/CHANGELOG.md)　·　[校验文件](https://github.com/ReganLi-Wow/academic-english-editor/releases/download/v3.0.2/academic-english-editor-v3.0.2.zip.sha256)
+[查看使用指南](skills/academic-english-editor/README.md)　·　[版本记录](skills/academic-english-editor/CHANGELOG.md)　·　[下载与校验](https://github.com/ReganLi-Wow/academic-english-editor/releases/latest)
 
 ## 关于我们
 

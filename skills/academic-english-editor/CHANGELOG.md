@@ -1,5 +1,11 @@
 # Changes
 
+## 3.1.0 · 2026-12-21
+
+- Added a bilingual walkthrough that follows one fictional study through sentence polishing, methods, results, abstract compression, a figure legend, terminology and reviewer correspondence.
+- Expanded both repository guides and the installed user guide to describe the full skill, the scope of the original editorial review and the separate public teaching collection.
+- Preserved the invocation, existing reference banks, 60 practice cases, 36 review tasks and local tool interfaces.
+
 ## 3.0.2 · 2026-12-18
 
 - Added the publishing team, contact address and attribution to the skill and its guide.

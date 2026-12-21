@@ -2,12 +2,14 @@
 name: academic-english-editor
 description: Polish academic English, translate Chinese research writing into English, or compare a manuscript with its edited version. Use for scholarly sentences, papers, abstracts, captions, tables and responses to reviewers. Resolve ambiguous terminology in context, improve the flow of an argument and check that the evidence still supports each claim.
 metadata:
-  version: "3.0.2"
+  version: "3.1.0"
 ---
 
-# Academic English Editor v3.0.2
+# Academic English Editor v3.1.0
 
 Give the author usable text first. Preserve what was studied, what happened and how far the evidence reaches. A clear sentence can stay as it is.
+
+For a demonstration or a request that spans several sections, the [worked manuscript example](references/walkthrough.md) shows how to polish a sentence, improve paragraph order and translate results from Chinese. Keep the example's fictional facts separate from the author's paper. For routine tasks, work directly on the supplied text.
 
 ## Choose the scope
 
